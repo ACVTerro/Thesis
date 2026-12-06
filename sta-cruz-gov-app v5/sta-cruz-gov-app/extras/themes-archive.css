@@ -1,0 +1,163 @@
+/* ==========================================================================
+   Design themes for review. Default (no data-theme) = the original look.
+   Set with <html data-theme="lawa|bituin|kesong">. Works for the app,
+   the public website and the staff portal (they share token names).
+
+   Each theme is drawn from Santa Cruz, Laguna itself:
+   - lawa    : Laguna de Bay on the north and west edge, and the Santa Cruz River that flows into it.
+   - bituin  : "Land of Star" nickname, the Holy Cross the town is named for, and the 1602/1608
+               Baroque Immaculate Conception Parish Church (feast day Dec 8).
+   - kesong  : Kesong Puti, the carabao-milk white cheese behind the town's April festival
+               (served with pandesal and hot chocolate).
+   Colors are inspired by these, not taken from the official municipal seal (not yet supplied).
+   ========================================================================== */
+
+/* ---------- LAWA : lake and sunrise ---------- */
+html[data-theme="lawa"]{
+  --stage-accent:#0A6C8E;
+  --p:#0A6C8E;--pd:#063B52;--pt:#DDF1F7;--ac:#FF9E3D;--act:#FFF0DC;--bg:#F1F8FA;--sf:#fff;
+  --tx:#0E2A36;--mu:#4F6B77;--ln:#D5E5EB;--pl:#0A6C8E;--warn:#7A4A00;
+}
+html[data-theme="lawa"] .phone.dark{
+  --p:#2A7C9B;--pd:#0B3A4E;--pt:#17394A;--ac:#FF9E3D;--act:#3A2E12;--bg:#0F1A20;--sf:#16252D;
+  --tx:#E8EEF1;--mu:#A5B7C0;--ln:#2A414C;--pl:#8FD0E8;--warn:#F2C871;
+}
+html[data-theme="lawa"] .hd{background-color:var(--p);background-image:linear-gradient(155deg,var(--p) 0%,var(--pd) 135%);border-radius:0 0 30px 30px}
+html[data-theme="lawa"] .welcome{background-color:var(--p);background-image:linear-gradient(175deg,var(--p) 0%,var(--pd) 100%)}
+html[data-theme="lawa"] .logo{border-radius:50%;box-shadow:0 0 0 8px rgba(255,158,61,.25)}
+html[data-theme="lawa"] .card,html[data-theme="lawa"] .row{border-radius:18px;box-shadow:0 8px 20px -14px rgba(6,59,82,.35)}
+html[data-theme="lawa"] .tile{border-radius:50%}
+html[data-theme="lawa"] .hero{background-color:var(--p);background-image:linear-gradient(135deg,var(--p),var(--pd));position:relative;overflow:hidden}
+html[data-theme="lawa"] .hero::before{content:"";position:absolute;inset:auto 0 0 0;height:90px;opacity:.14;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='60' viewBox='0 0 240 60'%3E%3Cg fill='none' stroke='white' stroke-width='1.6'%3E%3Cpath d='M0 20Q30 6 60 20T120 20T180 20T240 20'/%3E%3Cpath d='M0 44Q30 30 60 44T120 44T180 44T240 44'/%3E%3C/g%3E%3C/svg%3E") repeat-x}
+html[data-theme="lawa"] .hero>.wrap{position:relative}
+
+/* ---------- BITUIN : star, cross and the old church ---------- */
+html[data-theme="bituin"]{
+  --stage-accent:#26357E;
+  --p:#26357E;--pd:#17205A;--pt:#E8EBFA;--ac:#E0A829;--act:#FBF2D4;--bg:#F6F5F0;--sf:#fff;
+  --tx:#151A33;--mu:#555B7A;--ln:#E0DFE6;--pl:#26357E;--ok:#1F7A45;--ok-s:#1A6E3D;--no:#B3261E;--no-s:#B3261E;--warn:#6B4A00;
+}
+html[data-theme="bituin"] .phone.dark{
+  --p:#3F52A8;--pd:#1A2260;--pt:#1E2750;--ac:#E8B84A;--act:#3A3012;--bg:#0E1226;--sf:#171C36;
+  --tx:#ECEEF7;--mu:#A9B0CC;--ln:#2B3358;--pl:#A9B8FF;--warn:#F2C871;
+}
+html[data-theme="bituin"] :is(h1,h2,h3,.h3){font-family:'Fraunces',Georgia,'Times New Roman',serif;letter-spacing:-.01em}
+html[data-theme="bituin"] .hd{border-radius:0;border-bottom:4px solid var(--ac)}
+html[data-theme="bituin"] .hd::after{opacity:.16;animation:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='white' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E") 0 0/56px 56px repeat}
+html[data-theme="bituin"] .welcome::before{width:330px;height:330px;right:-110px;top:-60px;border-radius:0;filter:none;animation:none;opacity:.22;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23E0A829' stroke-width='1.6'%3E%3Crect x='50' y='50' width='100' height='100'/%3E%3Crect x='50' y='50' width='100' height='100' transform='rotate(45 100 100)'/%3E%3Ccircle cx='100' cy='100' r='62'/%3E%3Ccircle cx='100' cy='100' r='94'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+html[data-theme="bituin"] .welcome{background-color:var(--p);background-image:linear-gradient(180deg,var(--p) 0%,var(--pd) 100%)}
+html[data-theme="bituin"] .logo{border-radius:50%;border:3px solid #fff}
+html[data-theme="bituin"] :is(.btn,.btn.sm2,.inp,.opt,.searchbar,.advisory,.chip,.pill){border-radius:8px}
+html[data-theme="bituin"] :is(.card,.row){border-radius:10px}
+html[data-theme="bituin"] .tile{border-radius:8px}
+html[data-theme="bituin"] .quick .tile{border-radius:10px}
+html[data-theme="bituin"] .seg{border-radius:8px}
+html[data-theme="bituin"] .seg label{border-radius:6px}
+html[data-theme="bituin"] .nav{border-top:3px solid var(--ac)}
+html[data-theme="bituin"] .hero{background-color:var(--p);background-image:linear-gradient(135deg,var(--p),var(--pd));position:relative;overflow:hidden;border-bottom:5px solid var(--ac)}
+html[data-theme="bituin"] .hero::before{content:"";position:absolute;inset:0;opacity:.1;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='white' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E") 0 0/56px 56px repeat}
+html[data-theme="bituin"] .hero>.wrap{position:relative}
+html[data-theme="bituin"] :is(.btn,.brand i,nav.m a){border-radius:8px}
+html[data-theme="bituin"] .side{border-right:4px solid var(--ac)}
+
+/* ---------- KESONG : cheese, pandesal and tsokolate ---------- */
+html[data-theme="kesong"]{
+  --stage-accent:#6B3A22;
+  --font:'Nunito','Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --p:#6B3A22;--pd:#4A2716;--pt:#F6E9DD;--ac:#F2C14E;--act:#FDF3D2;--bg:#FBF6EC;--sf:#FFFDF8;
+  --tx:#2B1B12;--mu:#6B574A;--ln:#E9DCCB;--pl:#6B3A22;--ok:#2F6B3A;--ok-s:#2A6A36;--okt:#E4F1DF;--warn:#6B4A00;
+}
+html[data-theme="kesong"] .phone.dark{
+  --p:#9A5B38;--pd:#4A2A18;--pt:#3A2A20;--ac:#F2C14E;--act:#3A2E12;--bg:#1A1411;--sf:#251C17;
+  --tx:#F3EAE2;--mu:#BDAEA3;--ln:#43342B;--pl:#F0B58A;--warn:#F2C871;--ok-s:#2A6A36;
+}
+html[data-theme="kesong"] .phone{font-family:var(--font)}
+html[data-theme="kesong"] :is(button,input,select,textarea){font-family:inherit}
+html[data-theme="kesong"] .hd{border-radius:0 0 40px 40px;padding-bottom:26px}
+html[data-theme="kesong"] .hd::after{opacity:.14;animation:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='white'%3E%3Ccircle cx='14' cy='18' r='7'/%3E%3Ccircle cx='58' cy='12' r='4'/%3E%3Ccircle cx='80' cy='44' r='9'/%3E%3Ccircle cx='34' cy='56' r='5'/%3E%3Ccircle cx='10' cy='82' r='4'/%3E%3Ccircle cx='62' cy='80' r='6'/%3E%3C/g%3E%3C/svg%3E") 0 0/96px 96px repeat}
+html[data-theme="kesong"] .welcome{background-color:var(--p);background-image:linear-gradient(175deg,var(--p) 0%,var(--pd) 100%)}
+html[data-theme="kesong"] .welcome::after{background:radial-gradient(circle at 60% 40%,rgba(242,193,78,.35),rgba(242,193,78,0) 70%)}
+html[data-theme="kesong"] .logo{border-radius:28px;transform:rotate(-6deg)}
+html[data-theme="kesong"] :is(.btn,.btn.sm2){border-radius:999px}
+html[data-theme="kesong"] :is(.card,.row){border-radius:22px}
+html[data-theme="kesong"] :is(.opt,.inp,.searchbar,.advisory){border-radius:18px}
+html[data-theme="kesong"] .tile{border-radius:18px}
+html[data-theme="kesong"] .quick .tile{border-radius:22px}
+html[data-theme="kesong"] .seg{border-radius:999px}
+html[data-theme="kesong"] .seg label{border-radius:999px}
+html[data-theme="kesong"] .nav{border-top:0;border-radius:24px 24px 0 0;box-shadow:0 -8px 20px -14px rgba(74,39,22,.4)}
+html[data-theme="kesong"] h1,html[data-theme="kesong"] h2{font-weight:800}
+html[data-theme="kesong"] .hero{background-color:var(--p);background-image:linear-gradient(135deg,var(--p),var(--pd));position:relative;overflow:hidden}
+html[data-theme="kesong"] .hero::before{content:"";position:absolute;inset:0;opacity:.09;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='white'%3E%3Ccircle cx='14' cy='18' r='7'/%3E%3Ccircle cx='58' cy='12' r='4'/%3E%3Ccircle cx='80' cy='44' r='9'/%3E%3Ccircle cx='34' cy='56' r='5'/%3E%3Ccircle cx='10' cy='82' r='4'/%3E%3Ccircle cx='62' cy='80' r='6'/%3E%3C/g%3E%3C/svg%3E") 0 0/96px 96px repeat}
+html[data-theme="kesong"] .hero>.wrap{position:relative}
+html[data-theme="kesong"] :is(.btn,.brand i,nav.m a){border-radius:999px}
+
+
+/* ---------- BLEND : Bituin structure + Kesong warmth ---------- */
+html[data-theme="blend"]{
+  --stage-accent:#2B3680;
+  --font:'Nunito','Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --p:#2B3680;--pd:#1B2160;--pt:#F2EBDD;--ac:#E8B94A;--act:#FBF1D2;--bg:#FBF6EC;--sf:#FFFDF8;
+  --tx:#2A1E1A;--mu:#6B5A52;--ln:#E9DDCB;--pl:#2B3680;--ok:#2F6B3A;--ok-s:#2A6A36;--okt:#E4F1DF;--no:#B3261E;--no-s:#B3261E;--warn:#6B4A00;
+}
+html[data-theme="blend"] .phone.dark{
+  --p:#4455A8;--pd:#1E2562;--pt:#2A2640;--ac:#E8B94A;--act:#3A3012;--bg:#14121A;--sf:#1E1B26;
+  --tx:#F1EAE2;--mu:#BDB2AA;--ln:#3A3340;--pl:#B9C3FF;--warn:#F2C871;--ok-s:#2A6A36;
+}
+html[data-theme="blend"] .phone{font-family:var(--font)}
+html[data-theme="blend"] :is(button,input,select,textarea){font-family:inherit}
+html[data-theme="blend"] :is(h1,h2,h3,.h3){font-family:'Fraunces',Georgia,'Times New Roman',serif;letter-spacing:-.01em}
+html[data-theme="blend"] .hd{border-radius:0 0 28px 28px;border-bottom:4px solid var(--ac)}
+html[data-theme="blend"] .hd::after{opacity:.15;animation:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='white' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E") 0 0/56px 56px repeat}
+html[data-theme="blend"] .welcome{background-color:var(--p);background-image:linear-gradient(175deg,var(--p) 0%,var(--pd) 100%)}
+html[data-theme="blend"] .welcome::before{width:330px;height:330px;right:-110px;top:-60px;border-radius:0;filter:none;animation:none;opacity:.22;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23E8B94A' stroke-width='1.6'%3E%3Crect x='50' y='50' width='100' height='100'/%3E%3Crect x='50' y='50' width='100' height='100' transform='rotate(45 100 100)'/%3E%3Ccircle cx='100' cy='100' r='62'/%3E%3Ccircle cx='100' cy='100' r='94'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+html[data-theme="blend"] .welcome::after{background:radial-gradient(circle at 60% 40%,rgba(232,185,74,.3),rgba(232,185,74,0) 70%)}
+html[data-theme="blend"] .logo{border-radius:50%;border:3px solid #fff}
+html[data-theme="blend"] :is(.btn,.btn.sm2){border-radius:14px}
+html[data-theme="blend"] :is(.card,.row){border-radius:18px}
+html[data-theme="blend"] :is(.opt,.inp,.searchbar,.advisory){border-radius:14px}
+html[data-theme="blend"] .tile{border-radius:14px}
+html[data-theme="blend"] .quick .tile{border-radius:18px}
+html[data-theme="blend"] .seg{border-radius:14px}
+html[data-theme="blend"] .seg label{border-radius:10px}
+html[data-theme="blend"] .nav{border-top:3px solid var(--ac);border-radius:20px 20px 0 0}
+html[data-theme="blend"] .hero{background-color:var(--p);background-image:linear-gradient(135deg,var(--p),var(--pd));position:relative;overflow:hidden;border-bottom:5px solid var(--ac)}
+html[data-theme="blend"] .hero::before{content:"";position:absolute;inset:0;opacity:.1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='white' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E") 0 0/56px 56px repeat}
+html[data-theme="blend"] .hero>.wrap{position:relative}
+html[data-theme="blend"] :is(.btn,.brand i,nav.m a){border-radius:14px}
+html[data-theme="blend"] .side{border-right:4px solid var(--ac)}
+
+/* blend: modern sparkle motif (replaces the outlined star) */
+html[data-theme="blend"] .hd::after{opacity:.07;animation:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='white'%3E%3Cpath transform='translate(10 10)' d='M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z'/%3E%3Cpath transform='translate(56 50) scale(.55)' d='M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z' opacity='.7'/%3E%3Ccircle cx='62' cy='14' r='2'/%3E%3Ccircle cx='20' cy='66' r='1.6'/%3E%3C/g%3E%3C/svg%3E") 0 0/88px 88px repeat}
+html[data-theme="blend"] .hero::before{opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='white'%3E%3Cpath transform='translate(10 10)' d='M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z'/%3E%3Cpath transform='translate(56 50) scale(.55)' d='M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z' opacity='.7'/%3E%3Ccircle cx='62' cy='14' r='2'/%3E%3Ccircle cx='20' cy='66' r='1.6'/%3E%3C/g%3E%3C/svg%3E") 0 0/88px 88px repeat}
+html[data-theme="blend"] .welcome::before{width:250px;height:250px;right:-60px;top:6px;opacity:.13;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F6D77E'/%3E%3Cstop offset='1' stop-color='%23E8B94A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath transform='translate(10 10) scale(4.17)' fill='url(%23g)' d='M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z'/%3E%3Cpath transform='translate(84 12) scale(.9)' fill='%23F6D77E' d='M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z'/%3E%3Ccircle cx='100' cy='96' r='3' fill='%23F6D77E'/%3E%3C/svg%3E") center/contain no-repeat}
+@media (prefers-reduced-motion:no-preference){
+  html[data-theme="blend"] .welcome::before{animation:spark 10s ease-in-out infinite alternate}
+  @keyframes spark{from{transform:rotate(-2deg) scale(.98)}to{transform:rotate(2deg) scale(1.02)}}
+}
+html[data-theme="blend"] .phone.rm .welcome::before{animation:none}
+
+/* ---------- theme switcher (review aid only, not part of the real app) ---------- */
+.themes{display:flex;flex-direction:column;gap:6px;margin:14px 0 2px}
+.themes h2{margin:0;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--stage-muted,#55646E);font-weight:800}
+.themes .opts{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tbtn{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--stage-line,#D3DDE2);background:var(--stage-card,#fff);color:var(--stage-fg,#12222B);font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;text-align:left;line-height:1.2}
+.tbtn small{display:block;font-weight:500;color:var(--stage-muted,#55646E);font-size:11px}
+.tbtn:hover{border-color:var(--stage-accent,#0B5C7A)}
+.tbtn[aria-pressed="true"]{border-color:var(--stage-accent,#0B5C7A);box-shadow:inset 0 0 0 1px var(--stage-accent,#0B5C7A)}
+.tbtn .sw2{display:flex;flex:none;border-radius:50%;overflow:hidden;width:22px;height:22px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.tbtn .sw2 i{flex:1}
+.theme-fab{position:fixed;right:14px;bottom:14px;z-index:50;background:var(--sf,#fff);color:var(--tx,#12222B);border:1px solid var(--ln,#E1E7EB);border-radius:14px;padding:10px;box-shadow:0 10px 30px -10px rgba(0,0,0,.35);max-width:260px}
+.theme-fab .themes{margin:0}
+.theme-fab .themes h2{color:var(--mu,#5B6B75)}
+.theme-fab .tbtn{background:var(--sf,#fff);color:var(--tx,#12222B);border-color:var(--ln,#E1E7EB)}
+.theme-fab .tbtn small{color:var(--mu,#5B6B75)}
+.theme-fab .tbtn[aria-pressed="true"]{border-color:var(--p,#0B5C7A);box-shadow:inset 0 0 0 1px var(--p,#0B5C7A)}
+.phone .themes .tbtn{background:var(--sf);color:var(--tx);border-color:var(--ln)}
+.phone .themes .tbtn small,.phone .themes h2{color:var(--mu)}
+.phone .themes .tbtn[aria-pressed="true"]{border-color:var(--p);box-shadow:inset 0 0 0 1px var(--p)}
+@media print{.theme-fab{display:none}}

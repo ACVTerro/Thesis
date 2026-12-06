@@ -1,0 +1,26 @@
+/* Website motion layer. Remove the <link> to turn it off. */
+:root{--ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1)}
+.btn,.card,nav.m a,.util a,.util button{transition:transform .18s var(--ease),box-shadow .25s var(--ease),filter .2s,background-color .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn:not(.ghost):not(.w){box-shadow:0 10px 18px -12px rgba(8,50,70,.7)}
+a.card:hover{transform:translateY(-3px)}
+header.mast{transition:box-shadow .25s}header.mast.scrolled{box-shadow:0 10px 24px -16px rgba(8,50,70,.4)}
+nav.m a{position:relative}
+nav.m a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;border-radius:2px;background:var(--p);transform:scaleX(0);transition:transform .25s var(--ease)}
+nav.m a:hover::after,nav.m a[aria-current="page"]::after{transform:scaleX(1)}
+.page:not([hidden]){animation:pg .4s var(--ease)}
+@keyframes pg{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.hero{position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero::before{width:520px;height:520px;right:-160px;top:-200px;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,0) 68%);animation:drift 16s ease-in-out infinite alternate}
+.hero::after{width:420px;height:420px;left:-140px;bottom:-220px;background:radial-gradient(circle,rgba(242,178,58,.26),rgba(242,178,58,0) 68%);animation:drift 20s ease-in-out infinite alternate-reverse}
+.hero .wrap{position:relative;z-index:1}
+@keyframes drift{to{transform:translate(-40px,36px) scale(1.1)}}
+.hero h1,.hero p,.hero .acts,.hero .search{animation:pg .7s var(--ease) both}.hero p{animation-delay:.08s}.hero .acts{animation-delay:.16s}.hero .search{animation-delay:.24s}
+.alert .i{animation:wob 2.4s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes wob{0%,86%,100%{transform:none}90%{transform:rotate(-12deg)}94%{transform:rotate(10deg)}98%{transform:rotate(-5deg)}}
+.tile{transition:transform .3s var(--spring)}a.card:hover .tile{transform:scale(1.08) rotate(-3deg)}
+.toast{transition:opacity .22s,transform .35s var(--spring)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
