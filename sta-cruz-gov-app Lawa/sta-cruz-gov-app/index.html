@@ -1,0 +1,1168 @@
+<!doctype html>
+<html lang="en" data-theme="blend">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sta. Cruz Gov App Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17.5v.01"/></symbol>
+    <symbol id="i-bldg" viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19c2-4 5-7 9-9"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 15c2.5.5 4 2.3 4 5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-call" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9 5.5 4h13L20 9M4 9v11h16V9M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0A2.7 2.7 0 0 0 20 9M10 20v-5h4v5"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17v.01"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 4H5v16h4M16 8l4 4-4 4M20 12H9"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-1.5 1.8-2 3-2s2.5.5 3 2M14 10h4M14 13h3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4l-4 16-4-6z"/><path d="m12 14 8-10"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+    <symbol id="i-wifioff" viewBox="0 0 24 24"><path d="M3 3l18 18M5 12.5a10 10 0 0 1 4-2.4M19 12.5a10 10 0 0 0-5.5-2.9M8.5 16a5 5 0 0 1 3-1.4M15.5 16a5 5 0 0 0-1.2-.9M12 20h.01"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 13l2-8h12l2 8M4 13v6h16v-6M4 13h5l1 2h4l1-2h5"/></symbol>
+  </defs>
+</svg>
+
+<div class="stage">
+  <aside class="index" aria-label="Screens">
+    <div>
+      <h1>Sta. Cruz, Laguna Gov App</h1>
+      <p class="sub">Clickable design prototype. Tap any button in the phone, or jump to a screen below.</p>
+    </div>
+    <nav id="index-nav"></nav>
+    <p class="note"><a href="web/admin.html#login" style="font-weight:700;color:var(--stage-accent)">Open the staff web portal prototype &rarr;</a><br><a href="web/site.html" style="font-weight:700;color:var(--stage-accent)">Open the public website prototype &rarr;</a></p>
+    <p class="note">Content is for design review only. Hotlines, contact email, office hours, offices and barangays come from the Santa Cruz, Laguna Sangguniang Bayan website (sbstacruz.com). Fees, processing times, names and news items are placeholders.</p>
+  </aside>
+
+  <main class="phone-wrap">
+    <div class="phone" id="phone">
+
+      <!-- 1 WELCOME -->
+      <section class="screen welcome photo-screen" id="s-welcome" data-title="Welcome" data-group="Get started" hidden>
+        <div class="photo-bg" aria-hidden="true"></div>
+        <div class="scroll">
+          <div class="logo"><img src="assets/seal.png" alt="Seal of the Municipality of Santa Cruz, Laguna" width="72" height="72"></div>
+          <h1>Mabuhay sa<br>Santa Cruz</h1>
+          <p class="lead">Your town hall in your pocket. Request documents, pay fees, report concerns and get local updates from the Municipality of Santa Cruz, Laguna.</p>
+          <ul class="feat">
+            <li><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg>Document requests, tracked end to end</li>
+            <li><svg class="i s22" aria-hidden="true"><use href="#i-card"/></svg>Pay fees and taxes online</li>
+            <li><svg class="i s22" aria-hidden="true"><use href="#i-alert"/></svg>Report issues with a photo and location</li>
+          </ul>
+          <div class="spacer"></div>
+          <a class="btn accent" href="#signin">Create account</a>
+          <a class="btn outline-w" href="#signin">Sign in</a>
+          <a class="link-w" href="#onboarding">How it works</a>
+          <a class="link-w" data-guest href="#home" style="padding-top:8px">Continue as guest</a>
+          <a class="link-w" href="#track" style="padding-top:8px">Track a request without signing in</a>
+        </div>
+      </section>
+
+      <!-- 2 SIGN IN -->
+      <section class="screen photo-screen" id="s-signin" data-title="Sign in" data-group="Get started" hidden>
+        <div class="photo-bg" aria-hidden="true"></div>
+        <div class="scroll" style="padding:56px 24px 24px;gap:16px">
+          <div class="tile" style="width:56px;height:56px;border-radius:16px;background:var(--p);color:var(--ac)"><svg class="i s28" aria-hidden="true"><use href="#i-shield"/></svg></div>
+          <h2 style="margin:0;font-size:30px;font-weight:800">Sign in</h2>
+          <p class="mu" style="margin:0;line-height:1.5">Use your mobile number. We will text you a one-time code.</p>
+          <label class="field"><span>Mobile number</span><input class="inp" id="mobile" type="tel" inputmode="tel" autocomplete="tel" name="mobile" placeholder="+63  9XX XXX XXXX"></label>
+          <a class="btn" href="#otp">Send code</a>
+          <div class="split" style="color:var(--mu);font-size:12px"><span class="divider" style="flex:1"></span>or<span class="divider" style="flex:1"></span></div>
+          <a class="btn ghost" href="#verify">Sign in with national ID</a>
+          <div class="spacer"></div>
+          <p class="mu sm center" style="margin:0;text-align:center">By continuing you agree to the Terms and the Privacy Notice. Your data is handled under the Data Privacy Act of 2012.</p>
+        </div>
+      </section>
+
+      <!-- 3 OTP -->
+      <section class="screen photo-screen" id="s-otp" data-title="Verify code" data-group="Get started" hidden>
+        <div class="photo-bg" aria-hidden="true"></div>
+        <div class="hd"><div class="t"><a class="back" href="#signin" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Verify your number</h2></div><p>Code sent to +63 9XX XXX 4821</p></div>
+        <div class="scroll" style="padding-top:32px;gap:20px">
+          <div class="otp" id="otp">
+            <input inputmode="numeric" maxlength="1" aria-label="Digit 1" value="4"><input inputmode="numeric" maxlength="1" aria-label="Digit 2" value="8"><input inputmode="numeric" maxlength="1" aria-label="Digit 3" value="2"><input inputmode="numeric" maxlength="1" aria-label="Digit 4"><input inputmode="numeric" maxlength="1" aria-label="Digit 5"><input inputmode="numeric" maxlength="1" aria-label="Digit 6">
+          </div>
+          <p class="sm mu" style="margin:0;text-align:center">Did not get it? <b style="color:var(--pl)">Resend in 0:42</b></p>
+          <div class="spacer"></div>
+          <a class="btn" href="#mpin">Verify</a>
+        </div>
+      </section>
+
+      <section class="screen photo-screen" id="s-mpin" data-title="Create PIN" data-group="Get started" hidden>
+        <div class="photo-bg" aria-hidden="true"></div>
+<div class="hd"><div class="t"><a class="back" href="#otp" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Create a PIN</h2></div><p>Protects your account on this phone</p></div><div class="scroll" style="gap:18px;align-items:center">
+<p class="mu" style="margin:8px 0 0;text-align:center;line-height:1.5">Choose a 6-digit PIN. You will use it to open the app and approve payments.</p>
+<div class="pinpad" data-next="verify" data-msg="PIN created."><div class="pin" aria-live="polite"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="err pin-err" role="alert" hidden></p><div class="keys"><button type="button" class="key" data-k="1">1</button><button type="button" class="key" data-k="2">2</button><button type="button" class="key" data-k="3">3</button><button type="button" class="key" data-k="4">4</button><button type="button" class="key" data-k="5">5</button><button type="button" class="key" data-k="6">6</button><button type="button" class="key" data-k="7">7</button><button type="button" class="key" data-k="8">8</button><button type="button" class="key" data-k="9">9</button><span></span><button type="button" class="key" data-k="0">0</button><button type="button" class="key" data-k="x" aria-label="Delete"><svg class="i s20" aria-hidden="true"><use href="#i-back"/></svg></button></div></div>
+<label class="row" style="width:100%"><div class="tx"><b>Use fingerprint or face unlock</b><span>You can still use your PIN</span></div><span class="sw"><input class="sr" type="checkbox" checked aria-label="Biometric unlock"></span></label>
+</div>
+      </section>
+
+      <!-- 4 VERIFY IDENTITY -->
+      <section class="screen" id="s-verify" data-title="Verify identity" data-group="Get started" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#otp" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Verify you are a resident</h2></div><p>Needed for official documents and payments</p></div>
+        <div class="scroll" style="gap:14px">
+          <div class="bars"><i class="on"></i><i class="on"></i><i></i></div>
+<div class="card"><b>What verification unlocks</b><div class="lvl"><div><em>1</em><span><b>Account</b> Browse services, news, hotlines, report a problem</span></div><div><em>2</em><span><b>Verified resident</b> Request documents, pay, resident ID, queue numbers</span></div></div></div>
+          <h3 class="h3">Upload a valid ID</h3>
+          <button type="button" class="drop ok" data-toast="Photo upload is not part of this design preview."><svg class="i s28" aria-hidden="true"><use href="#i-check"/></svg><b>Front of ID</b><span>Passport, driver's license, PhilSys or voter's ID</span></button>
+          <button type="button" class="drop" data-toast="Photo upload is not part of this design preview."><svg class="i s28" aria-hidden="true"><use href="#i-id"/></svg><b>Selfie holding your ID</b><span>Face the camera in good light</span></button>
+          <div class="callout"><svg class="i s18" aria-hidden="true"><use href="#i-lock"/></svg><p>Your ID is encrypted, used only to confirm residency, and deleted after review.</p></div>
+          <div class="spacer"></div>
+          <a class="btn" href="#start">Submit for verification</a>
+          <a href="#start" style="text-align:center;color:var(--pl);font-weight:600;font-size:13px;padding:14px 2px">I will do this later</a>
+        </div>
+      </section>
+
+      <!-- 5 HOME -->
+      <section class="screen" id="s-home" data-title="Home" data-group="Main" hidden>
+        <div class="hd home-hd" id="home-hd">
+          <div class="top">
+            <div><small id="greet">Magandang araw,</small><h2>Juan dela Cruz</h2></div>
+            <div class="acts"><a class="sos" href="#emergency"><svg class="i s16" aria-hidden="true"><use href="#i-alert"/></svg>Emergency</a><a class="ibtn" href="#alerts" aria-label="Notifications"><svg class="i s22" aria-hidden="true"><use href="#i-bell"/></svg></a></div>
+          </div>
+          <a class="searchbar" href="#search"><svg class="i s20" aria-hidden="true"><use href="#i-search"/></svg>Search services, forms, offices</a>
+        </div>
+        <div class="scroll" style="gap:14px">
+          <a class="advisory" href="#alerts"><svg class="i s22" aria-hidden="true"><use href="#i-alert"/></svg><div><b>Advisory: Water interruption</b><span>Barangay Poblacion II, Nov 24, 8 AM to 5 PM</span></div></a>
+          <div class="split"><h3 class="h3">Quick services</h3><span class="qa"><button type="button" class="linkbtn" id="q-edit" aria-expanded="false">Edit</button><a href="#services" style="color:var(--pl);font-weight:600;font-size:13px">See all</a></span></div>
+          <div class="quick" id="quick">
+            <a href="#service-detail"><span class="tile"><svg class="i s28" aria-hidden="true"><use href="#i-doc"/></svg></span>Certificates</a>
+            <a href="#pay"><span class="tile"><svg class="i s28" aria-hidden="true"><use href="#i-card"/></svg></span>Pay fees</a>
+            <a href="#report"><span class="tile"><svg class="i s28" aria-hidden="true"><use href="#i-alert"/></svg></span>Report</a>
+            <a href="#services"><span class="tile"><svg class="i s28" aria-hidden="true"><use href="#i-bldg"/></svg></span>Permits</a>
+          </div>
+          <div class="card qpanel" id="q-panel" hidden><div class="split"><b>Choose 4 shortcuts</b><span class="pill b2" id="q-count">4 of 4</span></div><div class="qchips" id="q-chips" role="group" aria-label="Shortcuts"></div><button type="button" class="btn sm2" id="q-done">Done</button></div>
+          <div class="two x-more"><a class="row" href="#visit" data-open="queue" style="flex-direction:column;align-items:flex-start;gap:8px"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-list"/></svg></span><div class="tx"><b>Queue number</b><span>Skip the line</span></div></a><a class="row" href="#hazards" style="flex-direction:column;align-items:flex-start;gap:8px"><span class="tile r s40"><svg class="i s20" aria-hidden="true"><use href="#i-wave"/></svg></span><div class="tx"><b>Weather and floods</b><span>Water level: Normal</span></div></a></div>
+          <h3 class="h3">Your active request</h3>
+          <a class="card" href="#request-detail">
+            <div class="split"><div><b style="font-size:15px">Barangay Clearance</b><div class="sm mu">Ref SC-2026-004187</div></div><span class="pill">Processing</span></div>
+            <div class="bars"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+            <div class="sm mu" style="font-weight:500">Step 2 of 4: Under review by the Barangay Secretary</div>
+          </a>
+          <a class="row fest x-more" id="fest" href="#events"><span class="date"><span id="fest-m">DEC</span><b id="fest-d">8</b></span><div class="tx"><span class="kick" id="fest-k">Coming up</span><b id="fest-n">Feast of the Immaculate Conception</b><span id="fest-s">December 8</span></div><span class="pill" id="fest-c">in 11 days</span></a>
+          <div class="card know x-more" id="know"><div class="split"><h3 class="h3"><svg class="i s20" aria-hidden="true" style="color:var(--ac);vertical-align:-3px;margin-right:6px"><use href="#i-star"/></svg>Know Santa Cruz</h3><span class="pill b2" id="know-n">1 of 7</span></div><p id="know-t">Santa Cruz became its own town on September 6, 1602, when it separated from Lumban.</p><div class="split"><a href="#about" style="color:var(--pl);font-weight:700;font-size:13px;padding:10px 0">More about the town</a><button type="button" class="btn ghost sm2" id="know-next" style="padding:10px 16px">Next fact</button></div></div>
+          <a class="row x-more" href="#explore"><span class="tile a s44"><svg class="i s22" aria-hidden="true"><use href="#i-map"/></svg></span><div class="tx"><b>Explore Santa Cruz</b><span>About the town, officials, barangays, Citizen's Charter</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <h3 class="h3 x-more">Latest from the Municipal Hall</h3>
+          <a class="row x-more" href="#news-detail"><span class="tile" style="width:64px;height:64px;border-radius:12px"><svg class="i s28" aria-hidden="true"><use href="#i-leaf"/></svg></span><div class="tx"><b style="line-height:1.4">Clean-up drive along the Laguna de Bay shoreline</b><span>Nov 21  ·  Environment Office</span></div></a>
+        </div>
+        <div class="nav" data-nav="home"></div>
+      </section>
+
+      <!-- 6 SERVICES -->
+      <section class="screen" id="s-services" data-title="Services" data-group="Main" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#home" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Services</h2></div><p>Everything the municipality offers, in one place</p><a class="searchbar" href="#search" style="margin-top:12px"><svg class="i s20" aria-hidden="true"><use href="#i-search"/></svg>Search services, forms, offices</a></div>
+        <div class="scroll" style="gap:8px">
+          <h4 class="h4" style="margin:2px 0 0">Most used</h4>
+          <div class="quick most">
+            <a href="#service-detail"><span class="tile"><svg class="i s28" aria-hidden="true"><use href="#i-doc"/></svg></span>Certificates</a>
+            <a href="#pay"><span class="tile a"><svg class="i s28" aria-hidden="true"><use href="#i-card"/></svg></span>Pay fees</a>
+            <a href="#report"><span class="tile r"><svg class="i s28" aria-hidden="true"><use href="#i-alert"/></svg></span>Report</a>
+            <a href="#business"><span class="tile g"><svg class="i s28" aria-hidden="true"><use href="#i-bldg"/></svg></span>Permits</a>
+          </div>
+          <h4 class="h4" style="margin:8px 0 0">All services</h4>
+          <div class="chips" role="radiogroup" aria-label="Filter services" style="margin-bottom:4px">
+            <label class="chip"><input class="sr" type="radio" name="svc" checked>All</label>
+            <label class="chip"><input class="sr" type="radio" name="svc">Popular</label>
+            <label class="chip"><input class="sr" type="radio" name="svc">Online</label>
+          </div>
+          <a class="row" data-keep style="border-color:var(--ac)" href="#guides"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-star"/></svg></span><div class="tx"><b>Guides for life events</b><span>Starting a business, having a baby, turning 60</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#service-detail"><span class="tile"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Civil Registry</b><span>Civil Registrar: birth, marriage and death certificates</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#business"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-store"/></svg></span><div class="tx"><b>Business and Permits</b><span>BPLO: Mayor's permit, renewals, clearances</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#tax"><span class="tile"><svg class="i s22" aria-hidden="true"><use href="#i-card"/></svg></span><div class="tx"><b>Taxes and Payments</b><span>Treasurer and Assessor: real property tax, fees, receipts</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#health"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-heart"/></svg></span><div class="tx"><b>Health Services</b><span>Municipal Health Office: certificates, appointments, programs</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#social"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-users"/></svg></span><div class="tx"><b>Social Welfare</b><span>MSWD: senior, PWD and solo parent assistance</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#garbage"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-leaf"/></svg></span><div class="tx"><b>Environment</b><span>Waste collection, clean-up drives, reports</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#hazards"><span class="tile r"><svg class="i s22" aria-hidden="true"><use href="#i-shield"/></svg></span><div class="tx"><b>Disaster and Safety</b><span>MDRRMO, police and fire hotlines</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#library" data-open="documents"><span class="tile"><svg class="i s22" aria-hidden="true"><use href="#i-book"/></svg></span><div class="tx"><b>Public Documents and Forms</b><span>Citizen's Charter, ordinances, forms, Transparency Seal</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#explore"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-map"/></svg></span><div class="tx"><b>Explore Santa Cruz</b><span>Town profile, officials, barangays, tourism, events, jobs</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <h4 class="h4" style="margin-top:6px">More</h4>
+          <a class="row" href="#national"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>National services</b><span>PSA, NBI, PhilSys, SSS and more via eGovPH</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#visit" data-open="queue"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-list"/></svg></span><div class="tx"><b>Visit the Hall</b><span>Book a time or get a queue number</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#livelihood"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-brief"/></svg></span><div class="tx"><b>Jobs and livelihood</b><span>Vacancies, farmers and fisherfolk, training</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#events"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-cal"/></svg></span><div class="tx"><b>Events and calendar</b><span>Events, deadlines and volunteering</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#consult"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-users"/></svg></span><div class="tx"><b>Have your say</b><span>Polls and public hearings</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#report" data-open="feedback"><span class="tile r"><svg class="i s22" aria-hidden="true"><use href="#i-mail"/></svg></span><div class="tx"><b>Feedback and complaints</b><span>Commend, suggest or file a complaint</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        </div>
+        <div class="nav" data-nav="services"></div>
+      </section>
+
+      <!-- 7 SERVICE DETAIL -->
+      <section class="screen" id="s-service-detail" data-title="Service detail" data-group="Main" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Barangay Clearance</h2></div><p>Barangay Hall</p></div>
+        <div class="scroll" style="gap:14px">
+          <p class="mu" style="margin:0;line-height:1.55">An official paper showing you are a resident in good standing, often asked for by employers, schools and banks.</p>
+          <div class="facts">
+            <div class="card"><svg class="i s20" aria-hidden="true"><use href="#i-card"/></svg><small>Fee</small><b>&#8369; 80</b></div>
+            <div class="card"><svg class="i s20" aria-hidden="true"><use href="#i-clock"/></svg><small>Time</small><b>1 to 2 days</b></div>
+            <div class="card"><svg class="i s20" aria-hidden="true"><use href="#i-pin"/></svg><small>Where</small><b>Barangay Hall</b></div>
+          </div>
+          <h3 class="h3">What you need</h3>
+          <div class="card reqs">
+            <div><span class="ck"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Valid government ID</div>
+            <div><span class="ck"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Proof of address in Santa Cruz</div>
+            <div><span class="ck"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Community tax certificate (cedula)</div>
+          </div>
+          <h3 class="h3">How it works</h3>
+          <div class="how"><div><em>1</em>Fill in your details and upload your ID</div><div><em>2</em>Pay the fee online or at the counter</div><div><em>3</em>Get a digital copy or pick it up with your code</div></div>
+          <div class="spacer"></div>
+          <a class="btn" href="#request">Start request</a>
+          <a class="btn ghost" href="#visit" data-open="book">Book an appointment</a>
+        </div>
+      </section>
+
+      <!-- 8 SEARCH -->
+      <section class="screen" id="s-search" data-title="Search" data-group="Main" hidden>
+        <div class="hd"><div class="srch"><a class="back" href="#home" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><label class="searchbar"><svg class="i s20" aria-hidden="true"><use href="#i-search"/></svg><input id="q" type="search" value="certificate" aria-label="Search services"></label></div></div>
+        <div class="scroll" style="gap:10px">
+          <h4 class="h4">3 results</h4>
+          <a class="row" href="#service-detail"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Barangay Clearance</b><span>Barangay Hall</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#service-detail"><span class="tile a s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Certificate of Indigency</b><span>MSWD</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#service-detail"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Birth Certificate (PSA copy)</b><span>Civil Registrar</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <h4 class="h4" style="margin-top:6px">Popular searches</h4>
+          <div class="chips"><a class="chip" href="#service-detail">Business permit</a><a class="chip" href="#pay">Real property tax</a><a class="chip" href="#service-detail">Cedula</a><a class="chip" href="#service-detail">Senior ID</a><a class="chip" href="#report">Garbage collection</a></div>
+        </div>
+      </section>
+
+      <!-- 9 REQUEST DOCUMENT -->
+      <section class="screen" id="s-request" data-title="Request document" data-group="Requests and payments" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#service-detail" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Barangay Clearance</h2><button type="button" class="draft" data-toast="Draft saved. Finish it later from My requests.">Save draft</button></div><p id="rq-sub">Step 1 of 4: Your details</p></div>
+        <div class="scroll" style="gap:14px">
+          <div class="stepper"><div class="on">Details</div><div>Upload ID</div><div>Pay</div><div>Submit</div></div>
+          <p class="stepnote" id="rq-note"><b>Step 1 of 4</b> · Your details · about 3 minutes left</p>
+          <div class="rq-step" data-step="1" style="display:flex;flex-direction:column;gap:14px">
+          <label class="field"><span>Full name</span><input class="inp" id="fname" value="Juan dela Cruz" autocomplete="name"></label>
+          <label class="field"><span>Barangay</span>
+            <select class="inp" id="brgy">
+              <option>Alipit</option><option>Bagumbayan</option><option>Bubukal</option><option>Calios</option><option>Duhat</option><option>Gatid</option><option>Jasaan</option><option>Labuin</option><option>Malinao</option><option>Oogong</option><option>Pagsawitan</option><option>Palasan</option><option>Patimbao</option><option>Poblacion I</option><option selected>Poblacion II</option><option>Poblacion III</option><option>Poblacion IV</option><option>Poblacion V</option><option>San Jose</option><option>San Juan</option><option>San Pablo Norte</option><option>San Pablo Sur</option><option>Santisima Cruz</option><option>Santo Angel Central</option><option>Santo Angel Norte</option><option>Santo Angel Sur</option>
+            </select></label>
+          <label class="field"><span>Complete address</span><input class="inp" id="addr" placeholder="House no., street, Santa Cruz, Laguna"></label>
+          <label class="field"><span>Purpose of request</span>
+            <select class="inp" id="purpose"><option value="" selected disabled>Select purpose</option><option>Employment</option><option>School</option><option>Bank or loan</option><option>Business</option><option>Other</option></select></label>
+          <div class="field"><span id="rcv">How do you want to receive it?</span>
+            <div class="seg" role="radiogroup" aria-labelledby="rcv"><label><input class="sr" type="radio" name="rcv" checked>Pick up at Hall</label><label><input class="sr" type="radio" name="rcv">Digital copy</label></div></div>
+          <div class="spacer"></div>
+          <button type="button" class="btn" id="rq-n1">Continue</button></div><div class="rq-step" data-step="2" hidden style="display:none;flex-direction:column;gap:14px">
+          <h3 class="h3">Upload a valid ID</h3>
+          <button type="button" class="drop" data-toast="Photo upload is not part of this design preview."><svg class="i s28" aria-hidden="true"><use href="#i-id"/></svg><b>Front of ID</b><span>Passport, driver's license, national ID or voter's ID</span></button>
+          <button type="button" class="drop" data-toast="Photo upload is not part of this design preview."><svg class="i s28" aria-hidden="true"><use href="#i-camera"/></svg><b>Proof of address</b><span>Utility bill, lease or barangay certification</span></button>
+          <p class="sm mu" style="margin:0">Already verified? Your ID on file can be reused. <a href="#wallet" style="color:var(--pl);font-weight:700">Use my saved ID</a></p>
+          <label class="opt" style="cursor:default"><input class="sr" type="checkbox" id="rq-ok"><span class="tx"><b>I confirm the information is true</b><span>False statements can be penalised by law</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <div class="spacer"></div>
+          <button type="button" class="btn" id="rq-n2">Continue to payment</button>
+          <button type="button" class="btn ghost" id="rq-b2">Back to details</button></div>
+        <a class="helpchip" href="#help" data-open="chat"><svg class="i s18" aria-hidden="true"><use href="#i-help"/></svg>Need help with this?</a>
+        </div>
+      </section>
+
+      <!-- 10 PAY -->
+      <section class="screen" id="s-pay" data-title="Pay fees" data-group="Requests and payments" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#request" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Pay fees</h2></div><p>Review and pay securely</p></div>
+        <div class="scroll" style="gap:14px">
+          <div class="card sum">
+            <div class="split"><div><b style="font-size:15px">Barangay Clearance</b><div class="sm mu">Ref SC-2026-004187</div></div><span class="pill">Unpaid</span></div>
+            <div class="divider"></div>
+            <div class="line">Processing fee<b>&#8369; 50.00</b></div>
+            <div class="line">Documentary stamp<b>&#8369; 30.00</b></div>
+            <div class="divider"></div>
+            <div class="line tot">Total<b>&#8369; 80.00</b></div>
+          </div>
+          <h3 class="h3">Choose how to pay</h3>
+          <label class="opt"><input class="sr" type="radio" name="pay" checked><span class="tile w s40"><svg class="i s22" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="tx"><b>GCash</b><span>Instant, confirmed in seconds</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="radio" name="pay"><span class="tile w s40"><svg class="i s22" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="tx"><b>Maya</b><span>Instant, confirmed in seconds</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="radio" name="pay"><span class="tile w s40"><svg class="i s22" aria-hidden="true"><use href="#i-bank"/></svg></span><span class="tx"><b>Online banking</b><span>Partner banks</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="radio" name="pay"><span class="tile w s40"><svg class="i s22" aria-hidden="true"><use href="#i-store"/></svg></span><span class="tx"><b>Over the counter</b><span>Pay at the Treasurer's Office with a reference code</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <div class="spacer"></div>
+          <a class="btn" href="#pay-success">Pay &#8369; 80.00</a>
+          <a href="#pay-failed" class="sm" style="text-align:center;color:var(--mu)">Design review: see the failed payment state</a>
+        <a class="helpchip" href="#help" data-open="chat"><svg class="i s18" aria-hidden="true"><use href="#i-help"/></svg>Need help with this?</a>
+        </div>
+      </section>
+
+      <!-- 11 PAY SUCCESS -->
+      <section class="screen" id="s-pay-success" data-title="Payment success" data-group="Requests and payments" hidden>
+        <div class="scroll done-body" style="padding-left:24px;padding-right:24px;gap:14px">
+          <div class="big"><div><svg class="i s32" aria-hidden="true"><use href="#i-check"/></svg></div></div>
+          <h2>Payment received</h2>
+          <p>We sent a receipt to your phone. Your request is now with the Barangay Secretary.</p>
+          <div class="card sum rcpt" style="gap:10px"><div class="rcpt-h"><img src="assets/seal.png" alt="" width="32" height="32"><span>Municipality of Santa Cruz<small>Official receipt (sample)</small></span></div>
+            <div class="line">Amount paid<b>&#8369; 80.00</b></div><div class="line">Method<b>GCash</b></div><div class="line">Reference<b>SC-2026-004187</b></div><div class="line">Date<b>Nov 26, 2026</b></div>
+          </div>
+          <div class="spacer"></div>
+          <a class="btn" href="#request-detail">Track my request</a>
+          <a class="btn ghost" href="#home">Back to home</a>
+        </div>
+      </section>
+
+      <section class="screen" id="s-requests" data-title="My requests" data-group="Requests and payments" hidden>
+<div class="hd"><h2>My requests</h2><p>Track documents, permits, reports and payments</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-rq" data-tab="active" checked>Active</label><label><input class="sr" type="radio" name="tab-rq" data-tab="done">Completed</label><label><input class="sr" type="radio" name="tab-rq" data-tab="payments">Payments</label></div></div><div class="scroll" data-panel="active">
+          <div class="upd"><span class="upd-t">Updated just now</span><button type="button" class="upd-b" aria-label="Refresh"><svg class="i s16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Refresh</button></div>
+          <a class="card" href="#request-detail"><div class="split"><div><b style="font-size:15px">Barangay Clearance</b><div class="sm mu">Ref SC-2026-004187</div></div><span class="pill">Processing</span></div><div class="bars"><i class="on"></i><i class="on"></i><i></i><i></i></div><div class="sm mu" style="font-weight:500">Step 2 of 4: Under review by the Barangay Secretary</div></a>
+          <a class="card" href="#request-detail"><div class="split"><div><b style="font-size:15px">Mayor's Permit Renewal</b><div class="sm mu">Ref SC-2026-003902</div></div><span class="pill g">Ready for pickup</span></div><div class="bars done"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="sm mu" style="font-weight:500">Step 4 of 4: Present your reference code at the Hall</div></a>
+          <a class="card" href="#request-detail"><div class="split"><div><b style="font-size:15px">Birth Certificate (PSA copy)</b><div class="sm mu">Ref SC-2026-004233</div></div><span class="pill b2">Submitted</span></div><div class="bars"><i class="on"></i><i></i><i></i><i></i></div><div class="sm mu" style="font-weight:500">Step 1 of 4: Waiting to be picked up by staff</div></a>
+          <a class="row" href="#report-done"><span class="tile r s44"><svg class="i s22" aria-hidden="true"><use href="#i-alert"/></svg></span><div class="tx"><b>Streetlight report</b><span>Crew assigned  ·  Nov 20</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        </div>
+        <div class="nav" data-nav="requests">
+</div><div class="scroll" data-panel="done" style="gap:12px">
+<a class="card" href="#request-detail"><div class="split"><div><b style="font-size:15px">Community Tax Certificate</b><div class="sm mu">Ref SC-2026-003411</div></div><span class="pill g">Completed</span></div><div class="bars done"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="sm mu" style="font-weight:500">Claimed Nov 10</div></a>
+<a class="card" href="#request-detail"><div class="split"><div><b style="font-size:15px">Barangay Clearance</b><div class="sm mu">Ref SC-2026-002876</div></div><span class="pill g">Completed</span></div><div class="bars done"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="sm mu" style="font-weight:500">Claimed Oct 12</div></a>
+<a class="row" href="#requests-empty"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-inbox"/></svg></span><div class="tx"><b>See the empty state</b><span>What a new account sees (design review only)</span></div></a>
+</div><div class="scroll" data-panel="payments" style="gap:12px">
+          <div class="chips" role="radiogroup" aria-label="Filter"><label class="chip"><input class="sr" type="radio" name="ph" checked>All</label><label class="chip"><input class="sr" type="radio" name="ph">Taxes</label><label class="chip"><input class="sr" type="radio" name="ph">Certificates</label><label class="chip"><input class="sr" type="radio" name="ph">Permits</label></div>
+          <h4 class="h4">November 2026</h4>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-check"/></svg></span><div class="tx"><b>Barangay Clearance</b><span>Nov 24  ·  GCash  ·  OR 0048213</span></div><b>₱ 80</b></div>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-check"/></svg></span><div class="tx"><b>Community Tax Certificate</b><span>Nov 10  ·  Over the counter  ·  OR 0047102</span></div><b>₱ 55</b></div>
+          <h4 class="h4">October 2026</h4>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-check"/></svg></span><div class="tx"><b>Real property tax</b><span>Oct 2  ·  Bank transfer  ·  OR 0045577</span></div><b>₱ 7,680</b></div>
+          <button type="button" class="btn ghost" data-toast="Receipts download as PDF in the real app."><svg class="i s18" aria-hidden="true"><use href="#i-download"/></svg>Download all receipts</button>
+          <p class="sm mu" style="margin:0">Amounts are sample data. Payment channels follow eGovPay: GCash, Maya, bank transfer and over the counter.</p>
+
+        
+</div>
+
+      </section>
+
+      <!-- 13 REQUEST DETAIL -->
+      <section class="screen" id="s-request-detail" data-title="Request detail" data-group="Requests and payments" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#requests" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Barangay Clearance</h2></div><p>Ref SC-2026-004187</p></div>
+        <div class="scroll" style="gap:14px">
+          <div class="card tl">
+            <div><span class="dot ok"><svg class="i s16" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Submitted</b><span>Nov 24, 9:12 AM</span><em class="m">Online · by you</em></div></div>
+            <div><span class="dot ok"><svg class="i s16" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Payment received</b><span>Nov 24, 9:15 AM</span><em class="m">GCash · &#8369; 80.00 · took 3 min</em></div></div>
+            <div><span class="dot cur"></span><div><b>Under review</b><span>Since Nov 24, 9:15 AM</span><em class="m">Barangay Secretary · usually same day</em></div></div>
+            <div class="wait"><span class="dot"></span><div><b>Ready for pickup</b><span>Estimated Nov 28</span><em class="m">Municipal Hall · Window 3</em></div></div>
+          </div>
+          <div class="card next"><span class="kick">Next step</span><b>Wait for the review</b><p>You do not need to do anything now. We will notify you when the clearance is ready.</p><span class="kick" style="margin-top:6px">Bring when you pick it up</span><ul class="bring"><li>One valid ID</li><li>This reference code: SC-2026-004187</li><li>Your payment receipt (saved in the app)</li></ul></div>
+          <div class="card center"><span class="sm mu" style="font-weight:600">Show this at the Municipal Hall</span><div class="qr">QR code</div><b style="font-size:16px;font-weight:800">SC-2026-004187</b></div>
+          <div class="two"><button type="button" class="btn ghost sm2" data-toast="Receipt download is not part of this design preview."><svg class="i s18" aria-hidden="true"><use href="#i-download"/></svg>Download receipt</button><a class="btn ghost sm2" href="#help">Contact office</a></div>
+          <a class="row" href="#rate"><span class="tile a s44"><svg class="i s22" aria-hidden="true"><use href="#i-star"/></svg></span><div class="tx"><b>Rate this service</b><span>Tell us how it went</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        <a class="helpchip" href="#help" data-open="chat"><svg class="i s18" aria-hidden="true"><use href="#i-help"/></svg>Need help with this?</a>
+        </div>
+      </section>
+
+      <section class="screen" id="s-report" data-title="Report and feedback" data-group="Community" hidden>
+<div class="hd"><div class="t"><a class="back" href="#home" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Report and feedback</h2></div><p>Problems, complaints, ideas and thanks</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-rep" data-tab="problem" checked>Report a problem</label><label><input class="sr" type="radio" name="tab-rep" data-tab="feedback">Feedback</label></div></div><div class="scroll" data-panel="problem" style="gap:14px">
+          <h3 class="h3" style="font-size:14px">What is the issue about?</h3>
+          <div class="chips" role="radiogroup" aria-label="Issue category">
+            <label class="chip"><input class="sr" type="radio" name="cat">Road damage</label><label class="chip"><input class="sr" type="radio" name="cat" checked>Streetlight</label><label class="chip"><input class="sr" type="radio" name="cat">Garbage</label><label class="chip"><input class="sr" type="radio" name="cat">Flooding</label><label class="chip"><input class="sr" type="radio" name="cat">Water supply</label><label class="chip"><input class="sr" type="radio" name="cat">Other</label>
+          <label class="chip"><input class="sr" type="radio" name="cat">Crime</label><label class="chip"><input class="sr" type="radio" name="cat">Fire</label><label class="chip"><input class="sr" type="radio" name="cat">Abuse</label><label class="chip"><input class="sr" type="radio" name="cat">Scam</label><label class="chip"><input class="sr" type="radio" name="cat">Red tape</label></div>
+<p class="sm mu" id="route" style="margin:-4px 0 0"></p>
+          <button type="button" class="drop" data-toast="Photo upload is not part of this design preview."><svg class="i s28" aria-hidden="true"><use href="#i-camera"/></svg><b>Add a photo</b><span>Clear photos help crews respond faster</span></button>
+          <a class="row" href="#report" data-toast="Location picking is not part of this design preview."><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-pin"/></svg><div class="tx"><b>Use my current location</b><span>Barangay Poblacion II, Santa Cruz</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <label class="field"><span>Describe the problem</span><textarea class="inp" id="desc" placeholder="The streetlight near the corner has been out for a week."></textarea></label>
+          <label class="split" style="font-weight:600;font-size:14px">Submit anonymously<span class="sw"><input class="sr" type="checkbox" aria-label="Submit anonymously"></span></label>
+          <div class="spacer"></div>
+          <a class="btn" href="#report-done">Submit report</a>
+        
+</div><div class="scroll" data-panel="feedback" style="gap:12px">
+          <div class="seg"><label><input class="sr" type="radio" name="fb" checked>Complaint</label><label><input class="sr" type="radio" name="fb">Suggestion</label><label><input class="sr" type="radio" name="fb">Commend</label></div>
+          <label class="field"><span>Office involved</span><select class="inp" ><option>Municipal Treasurer</option><option>Civil Registrar</option><option>BPLO</option><option>MSWD</option><option>Municipal Health Office</option><option>Other</option></select></label>
+          <label class="field"><span>Staff name (optional)</span><input class="inp" type="text" placeholder="If you know it" ></label>
+          <label class="field"><span>What happened?</span><textarea class="inp" placeholder="Date, place and what you experienced"></textarea></label>
+          <label class="row"><div class="tx"><b>Send anonymously</b><span>We will not know who you are, and cannot reply</span></div><span class="sw"><input class="sr" type="checkbox"></span></label>
+          <p class="sm mu" style="margin:0">Complaints are routed to the Mayor's office and tracked by reference number. Align the wait times shown here with the Anti-Red Tape Authority (ARTA) requirements.</p>
+          <div class="spacer"></div>
+          <a class="btn" href="#report-done" data-toast="Feedback sent. Ref FB-2026-0112.">Send</a>
+
+        
+</div>
+      </section>
+
+      <!-- 15 REPORT DONE -->
+      <section class="screen" id="s-report-done" data-title="Report submitted" data-group="Community" hidden>
+        <div class="scroll done-body" style="padding-left:24px;padding-right:24px;gap:14px">
+          <div class="big"><div><svg class="i s32" aria-hidden="true"><use href="#i-check"/></svg></div></div>
+          <h2>Report sent</h2>
+          <p>Thank you for helping keep Santa Cruz safe. We will tell you when a crew is assigned and when it is fixed.</p>
+          <div class="card sum" style="gap:10px"><div class="line">Reference<b>RPT-2026-001204</b></div><div class="line">Category<b>Streetlight</b></div><div class="line">Location<b>Poblacion II</b></div><div class="line">Status<b>Received</b></div></div>
+          <div class="spacer"></div>
+          <a class="btn" href="#requests">View my reports</a>
+          <a class="btn ghost" href="#home">Back to home</a>
+        </div>
+      </section>
+
+      <!-- 16 ALERTS -->
+      <section class="screen" id="s-alerts" data-title="Alerts and news" data-group="Community" hidden>
+        <div class="hd"><h2>Alerts and news</h2><p>Official updates from the Municipal Hall</p></div>
+        <div class="scroll" style="gap:12px">
+          <div class="upd"><span class="upd-t">Updated just now</span><button type="button" class="upd-b" aria-label="Refresh"><svg class="i s16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Refresh</button></div>
+          
+          <div class="chips" role="radiogroup" aria-label="Filter alerts"><label class="chip"><input class="sr" type="radio" name="al" checked>All</label><label class="chip"><input class="sr" type="radio" name="al">Advisories</label><label class="chip"><input class="sr" type="radio" name="al">News</label><label class="chip"><input class="sr" type="radio" name="al">Events</label></div>
+          <h4 class="h4">Today</h4>
+          <div class="row" style="border-color:var(--ac);align-items:flex-start"><span class="tile a s44"><svg class="i s22" aria-hidden="true"><use href="#i-alert"/></svg></span><div class="tx"><b style="line-height:1.4">Water interruption in Poblacion</b><span>Advisory  ·  Nov 24, 8 AM to 5 PM</span></div></div>
+          <a class="row" href="#news-detail" style="align-items:flex-start"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-leaf"/></svg></span><div class="tx"><b style="line-height:1.4">Clean-up drive along the Laguna de Bay shoreline</b><span>News  ·  Environment Office</span></div></a>
+          <h4 class="h4">Earlier this week</h4>
+          <div class="row" style="align-items:flex-start"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-clock"/></svg></span><div class="tx"><b style="line-height:1.4">Extended hours for business permit renewals</b><span>Notice  ·  Business Permits and Licensing</span></div></div>
+          <div class="row" style="align-items:flex-start"><span class="tile r s44"><svg class="i s22" aria-hidden="true"><use href="#i-heart"/></svg></span><div class="tx"><b style="line-height:1.4">Free medical mission at the Municipal Gym</b><span>Event  ·  Municipal Health Office</span></div></div>
+        </div>
+        <div class="nav" data-nav="alerts"></div>
+      </section>
+
+      <!-- 17 EMERGENCY -->
+      <section class="screen" id="s-emergency" data-title="Emergency" data-group="Community" hidden>
+        <div class="hd" style="background:var(--no-s)"><div class="t"><a class="back" href="#home" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Emergency</h2></div><p>Tap Call, or copy a number. In danger, call 911 first.</p></div>
+        <div class="scroll" style="gap:10px">
+          <div class="hot"><a class="call" href="tel:911" aria-label="Call 911"><svg class="i s22" aria-hidden="true"><use href="#i-call"/></svg></a><div><b>911</b><span>National emergency hotline</span></div></div>
+          <button type="button" class="btn danger" data-toast="Location sharing is not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-pin"/></svg>Share my location with responders</button>
+          <div class="card say"><span class="kick">What to tell the dispatcher</span><ol><li><b>What happened:</b> fire, accident, medical, crime or flood.</li><li><b>Where:</b> barangay, street and a nearby landmark.</li><li><b>Who you are:</b> your name and the number you are calling from.</li><li><b>Stay on the line</b> until they tell you to hang up.</li></ol></div>
+          <h4 class="h4" style="margin-top:4px">Local response</h4>
+          <div class="row"><span class="tile r s44"><svg class="i s22" aria-hidden="true"><use href="#i-wave"/></svg></span><div class="tx"><b>MDRRMO</b><span class="nums"><span>0916-904-9459</span><span>(049) 523-3780</span></span></div><a class="callbtn" href="tel:+639169049459">Call</a></div>
+          <div class="row"><span class="tile lg s44"><img src="assets/ag-pnp.png" alt="Philippine National Police" width="40" height="40"></span><div class="tx"><b>PNP Santa Cruz</b><span class="nums"><span>0998-598-5646</span><span>0967-630-4240</span><span>(049) 523-1815</span></span></div><a class="callbtn" href="tel:+639985985646">Call</a></div>
+          <div class="row"><span class="tile lg s44"><img src="assets/ag-bfp.png" alt="Bureau of Fire Protection" width="40" height="40"></span><div class="tx"><b>BFP Santa Cruz</b><span class="nums"><span>0910-766-1443</span><span>(049) 523-3752</span></span></div><a class="callbtn" href="tel:+639107661443">Call</a></div>
+          <a class="row" href="#hazards"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-wave"/></svg></span><div class="tx"><b>Weather, floods and evacuation centers</b><span>MDRRMO readiness info</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <p class="sm mu" style="margin:2px 0 0">Numbers are taken from the Santa Cruz, Laguna Sangguniang Bayan site and should be confirmed with the municipality before launch.</p>
+        </div>
+      </section>
+
+      <section class="screen" id="s-visit" data-title="Visit the Hall" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Visit the Hall</h2></div><p>Book a time, get a number, see your visits</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-visit" data-tab="book" checked>Book a time</label><label><input class="sr" type="radio" name="tab-visit" data-tab="queue">Get a number</label><label><input class="sr" type="radio" name="tab-visit" data-tab="mine">My visits</label></div></div><div class="scroll" data-panel="book" style="gap:10px">
+          <div class="days" role="radiogroup" aria-label="Date">
+            <label><input class="sr" type="radio" name="day">Mon<b>30</b></label><label><input class="sr" type="radio" name="day" checked>Tue<b>1</b></label><label><input class="sr" type="radio" name="day">Wed<b>2</b></label><label><input class="sr" type="radio" name="day">Thu<b>3</b></label><label><input class="sr" type="radio" name="day">Fri<b>4</b></label>
+          </div>
+          <h4 class="h4">Available slots</h4>
+          <div class="chips" role="radiogroup" aria-label="Time slot"><label class="chip"><input class="sr" type="radio" name="slot">8:00 AM</label><label class="chip"><input class="sr" type="radio" name="slot" checked>9:30 AM</label><label class="chip"><input class="sr" type="radio" name="slot">10:30 AM</label><label class="chip"><input class="sr" type="radio" name="slot">1:00 PM</label><label class="chip"><input class="sr" type="radio" name="slot">2:30 PM</label><label class="chip"><input class="sr" type="radio" name="slot">3:30 PM</label></div>
+          <h4 class="h4">Choose an office</h4>
+          <label class="opt"><input class="sr" type="radio" name="off" checked><span class="tile w s40"><svg class="i s20" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="tx"><b>Municipal Treasurer</b><span>Payments, real property tax</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="radio" name="off"><span class="tile w s40"><svg class="i s20" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="tx"><b>Municipal Civil Registrar</b><span>Birth, marriage and death records</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="radio" name="off"><span class="tile w s40"><svg class="i s20" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="tx"><b>Business Permits and Licensing (BPLO)</b><span>Permits and renewals</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="radio" name="off"><span class="tile w s40"><svg class="i s20" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="tx"><b>Municipal Social Welfare (MSWD)</b><span>Assistance and IDs</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <p class="sm mu" style="margin:0;display:flex;gap:8px;align-items:center"><svg class="i s16" aria-hidden="true"><use href="#i-clock"/></svg>Office hours: 8 AM to 5 PM</p>
+          <div class="spacer"></div>
+          <a class="btn" href="#requests" data-toast="Appointment booked for Tue, 9:30 AM.">Confirm appointment</a>
+        
+</div><div class="scroll" data-panel="queue" style="gap:12px">
+          <div id="q-pick" style="display:flex;flex-direction:column;gap:12px">
+          <label class="field"><span>Office / window</span><select class="inp" ><option>Municipal Treasurer - Payments</option><option>Municipal Civil Registrar - Certificates</option><option>Business Permits and Licensing (BPLO)</option><option>Municipal Assessor - Tax declarations</option><option>MSWD - Social welfare</option></select></label>
+          <label class="field"><span>Purpose</span><select class="inp" ><option>Payment</option><option>Request a certificate</option><option>Claim a document</option><option>Inquiry</option></select></label>
+          <div class="card kv"><div><span>Now serving</span><b>A-034</b></div><div><span>People waiting</span><b>7</b></div><div><span>Estimated wait</span><b>about 25 min</b></div></div>
+          <p class="sm mu" style="margin:0">Queue numbers are valid on the same day only. Priority lane: senior citizens, PWDs, pregnant women.</p>
+          <button type="button" class="btn" id="q-get"><svg class="i s20" aria-hidden="true"><use href="#i-list"/></svg>Get my number</button>
+          </div>
+          <div id="q-ticket" hidden style="display:none;flex-direction:column;gap:12px">
+            <div class="ticket"><span>Your number</span><strong>A-042</strong><em>Municipal Treasurer  ·  Payment</em><div class="perf"></div><div class="two"><div><small>Ahead of you</small><b>7</b></div><div><small>Est. wait</small><b>25 min</b></div></div></div>
+            <p class="sm mu" style="margin:0;display:flex;gap:8px;align-items:center"><svg class="i s16" aria-hidden="true"><use href="#i-bell"/></svg>We will notify you when you are 3 numbers away.</p>
+            <a class="btn" href="#requests">View in my requests</a>
+            <button type="button" class="btn ghost" id="q-cancel">Cancel my number</button>
+          </div>
+
+        
+</div><div class="scroll" data-panel="mine" style="gap:10px">
+<h4 class="h4">Upcoming</h4>
+<div class="row"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-cal"/></svg></span><div class="tx"><b>Municipal Treasurer</b><span>Tue, Dec 1 · 9:30 AM · Payments</span></div><button type="button" class="callbtn" data-toast="Appointment cancelled.">Cancel</button></div>
+<h4 class="h4">Renewals and reminders</h4>
+<div class="row"><span class="tile a s44"><svg class="i s22" aria-hidden="true"><use href="#i-clock"/></svg></span><div class="tx"><b>Mayor's Permit expires Dec 31</b><span>Renew before January to avoid a surcharge</span></div><a class="callbtn" href="#business">Renew</a></div>
+<div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-check"/></svg></span><div class="tx"><b>Senior ID ready for release</b><span>Claim at MSWD with your reference code</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></div>
+<div class="ph"><span class="ph-tag">Placeholder</span><b>Release and benefit tracking</b>Shows when an ID, a certificate or an assistance payout is ready, with the office and window to go to.</div>
+</div>
+      </section>
+
+      <section class="screen" id="s-help" data-title="Help and contact" data-group="Community" hidden>
+<div class="hd"><div class="t"><a class="back" href="#home" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Help and contact</h2></div><p>Chat, answers and numbers</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-help" data-tab="chat" checked>Chat</label><label><input class="sr" type="radio" name="tab-help" data-tab="faq">FAQ</label><label><input class="sr" type="radio" name="tab-help" data-tab="contact">Contact</label></div></div><div class="scroll" data-panel="chat" id="chat" style="gap:12px">
+          <div class="bub">Kumusta! I am the Santa Cruz assistant. I can answer questions about services, fees and offices, and hand you to a staff member any time. <span class="sm" style="opacity:.7">(Placeholder: AI assistant with human handoff.)</span></div>
+          <div class="chips"><button type="button" class="chip q" data-say="Track a request">Track a request</button><button type="button" class="chip q" data-say="Payment problem">Payment problem</button><button type="button" class="chip q" data-say="Requirements">Requirements</button><button type="button" class="chip q" data-say="Talk to staff">Talk to staff</button><a class="chip q" href="#help" data-open="contact">Contact details</a></div>
+          <div class="bub me">My payment went through but the status still says unpaid.</div>
+          <div class="bub">Sorry about that. Please share your reference number and we will check the payment right away.</div>
+        
+</div>
+<form data-panel="chat" class="composer" id="composer"><input id="msg" placeholder="Type your message" aria-label="Message" autocomplete="off"><button type="submit" aria-label="Send"><svg class="i s18" aria-hidden="true"><use href="#i-send"/></svg></button></form><div class="scroll" data-panel="faq" style="gap:12px">
+<details class="acc"><summary>How long does a barangay clearance take?<svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sample answer: usually the same day once the barangay secretary approves it. Replace with the number in the Citizen's Charter.</p></details><details class="acc"><summary>Do I need an account to use the app?<svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>You can browse information and track a request as a guest. Requests, payments and reports need a verified account.</p></details><details class="acc"><summary>How do I verify my identity?<svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Take a photo of one valid ID and a selfie. Staff confirm your residency, usually within 1 working day (sample).</p></details><details class="acc"><summary>What payment methods are accepted?<svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sample list: GCash, Maya, bank transfer and over-the-counter at the Treasurer. Confirm with the Treasurer.</p></details><details class="acc"><summary>I paid but my request did not update. What now?<svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Check Payment history for the receipt, then contact the help desk with your reference number.</p></details><details class="acc"><summary>Where do I pick up my document?<svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>At the Municipal Hall window shown on your request. Bring the QR code and a valid ID.</p></details><div class="ph"><span class="ph-tag">Placeholder</span><b>More questions</b>Add the 10 most common questions the municipal front desk gets today.</div><a class="btn ghost" href="#help">Still need help? Chat with us</a>
+        
+</div><div class="scroll" data-panel="contact" style="gap:12px">
+          <div class="card"><div class="kv">
+            <div><span>Phone</span><b>049-544-4683</b></div>
+            <div><span>Email</span><b>sangguniangbayan.scl@gmail.com</b></div>
+            <div><span>Address</span><b>[Municipal Hall street address]</b></div>
+            <div><span>Main trunkline</span><b>[Municipal Hall number]</b></div>
+          </div><p class="cap">Phone and email above are the Sangguniang Bayan office's. Add the Mayor's Office and Municipal Hall numbers.</p></div>
+          <a class="row" href="https://www.facebook.com/MunicipalityOfSantaCruzLaguna" target="_blank" rel="noopener"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-ext"/></svg></span><div class="tx"><b>Municipality of Santa Cruz, Laguna</b><span>Official Facebook page</span></div></a>
+          <a class="row" href="https://www.facebook.com/sbsantacruz19" target="_blank" rel="noopener"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-ext"/></svg></span><div class="tx"><b>Sangguniang Bayan and Public Information Office</b><span>Official Facebook page</span></div></a>
+          
+        
+<div class="ph"><span class="ph-tag">Placeholder</span><b>Helpline and Municipal Hall address</b>A short helpline number (like a 3-digit city helpline), the Municipal Hall street address, trunkline and a map.</div>
+</div>
+      </section>
+
+      <!-- 20 PROFILE -->
+      <section class="screen" id="s-profile" data-title="Profile" data-group="Account" hidden>
+        <div class="hd" style="align-items:center;padding-top:34px;gap:10px"><div class="ava">JD</div><h2>Juan dela Cruz</h2><span class="badge"><svg class="i s16" aria-hidden="true"><use href="#i-shield"/></svg>Verified resident  ·  Poblacion II</span></div>
+        <div class="scroll" style="gap:8px">
+          <a class="row" href="#wallet"><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-id"/></svg><div class="tx"><b>My Santa Cruz ID</b></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#family"><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-users"/></svg><div class="tx"><b>Family members</b></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#verify"><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-user"/></svg><div class="tx"><b>Personal information</b></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#requests" data-open="payments"><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-card"/></svg><div class="tx"><b>Payment history</b></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#privacy" data-open="notifications"><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-bell"/></svg><div class="tx"><b>Notifications and privacy</b></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#language"><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-globe"/></svg><div class="tx"><b>Language and accessibility</b></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#help"><svg class="i s22" style="color:var(--pl)" aria-hidden="true"><use href="#i-help"/></svg><div class="tx"><b>Help and contact</b></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a href="#welcome" style="display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;color:var(--no);font-weight:700"><svg class="i s20" aria-hidden="true"><use href="#i-out"/></svg>Sign out</a>
+        </div>
+        <div class="nav" data-nav="profile"></div>
+      </section>
+
+      <!-- 21 LANGUAGE -->
+      <section class="screen" id="s-language" data-title="Language and accessibility" data-group="Account" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#profile" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Language and accessibility</h2></div><p>Make the app work for everyone</p></div>
+        <div class="scroll" style="gap:14px">
+          <h3 class="h3" style="font-size:14px">Language</h3>
+          <div class="resbox">
+            <label class="opt"><input class="sr" type="radio" name="lang" data-lang="en" checked><span class="tx"><b>English</b><span>Default</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+            <label class="opt"><input class="sr" type="radio" name="lang" data-lang="fil"><span class="tx"><b>Filipino</b><span>Wikang Filipino</span></span><span class="rad"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          </div>
+          <h3 class="h3" style="font-size:14px">Text size</h3>
+          <div class="card"><p id="prev" style="margin:0;font-weight:500;font-size:16px">Your request is being processed.</p><div class="range"><span style="font-size:12px">A</span><input id="size" type="range" min="14" max="24" value="16" aria-label="Text size"><span style="font-size:20px">A</span></div></div>
+          <h3 class="h3" style="font-size:14px">Display</h3>
+          <div class="resbox">
+            <label class="opt" style="cursor:default"><span class="tx"><b>Dark mode</b><span>Easier on the eyes at night</span></span><span class="sw"><input class="sr" type="checkbox" aria-label="Dark mode" data-pref="dark"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>Simple mode</b><span>Larger text and only the main tasks on Home</span></span><span class="sw"><input class="sr" type="checkbox" aria-label="Simple mode" data-pref="simple"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>High contrast mode</b><span>Stronger colors and borders</span></span><span class="sw"><input class="sr" type="checkbox" aria-label="High contrast mode" data-pref="hc"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>Reduce motion</b><span>Fewer animations</span></span><span class="sw"><input class="sr" type="checkbox" aria-label="Reduce motion" data-pref="rm"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>Screen reader hints</b><span>Extra labels for VoiceOver and TalkBack</span></span><span class="sw"><input class="sr" type="checkbox" checked aria-label="Screen reader hints"></span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EXPLORE SANTA CRUZ ================= -->
+
+      <!-- 22 EXPLORE HUB -->
+      <section class="screen" id="s-explore" data-title="Explore hub" data-group="Explore Santa Cruz" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#home" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Explore Santa Cruz</h2></div><p>Know your town and your government</p></div>
+        <div class="scroll" style="gap:8px">
+          <figure class="hero-ph"><img src="assets/townhall.jpg" alt="Santa Cruz Town Hall, Laguna" loading="lazy"><figcaption>Santa Cruz Town Hall</figcaption></figure>
+          <a class="row" href="#about"><span class="tile"><svg class="i s22" aria-hidden="true"><use href="#i-pin"/></svg></span><div class="tx"><b>About Santa Cruz</b><span>Location, land use, vision and mission</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#officials"><span class="tile"><svg class="i s22" aria-hidden="true"><use href="#i-users"/></svg></span><div class="tx"><b>Municipal officials</b><span>Mayor, Vice Mayor, Sangguniang Bayan, department heads</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#barangays"><span class="tile"><svg class="i s22" aria-hidden="true"><use href="#i-bldg"/></svg></span><div class="tx"><b>Barangay directory</b><span>All 26 barangays and their officials</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#library"  data-open="charter"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-book"/></svg></span><div class="tx"><b>Public documents</b><span>Citizen's Charter, ordinances, forms and Transparency Seal</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#tourism"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-map"/></svg></span><div class="tx"><b>Tourism and places</b><span>Where to go, eat and stay</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#tourism" data-open="trail"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-map"/></svg></span><div class="tx"><b>Heritage walking trail</b><span>Eight landmarks, with a visited tracker</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#events"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-cal"/></svg></span><div class="tx"><b>Events and calendar</b><span>Events, deadlines and volunteering</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#livelihood" data-open="jobs"><span class="tile r"><svg class="i s22" aria-hidden="true"><use href="#i-brief"/></svg></span><div class="tx"><b>Jobs and livelihood</b><span>Vacancies, farmers and fisherfolk, DOLE programs</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#consult"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-users"/></svg></span><div class="tx"><b>Have your say</b><span>Polls and public hearings</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#help" data-open="contact"><span class="tile r"><svg class="i s22" aria-hidden="true"><use href="#i-mail"/></svg></span><div class="tx"><b>Help and contact</b><span>Chat, FAQ, phone, email and social pages</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        </div>
+      </section>
+
+      <!-- 23 ABOUT -->
+      <section class="screen" id="s-about" data-title="About Santa Cruz" data-group="Explore Santa Cruz" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#explore" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>About Santa Cruz</h2></div><p>Municipality of Santa Cruz, Laguna</p></div>
+        <div class="scroll" style="gap:14px">
+          <figure class="hero-ph"><img src="assets/townhall.jpg" alt="Santa Cruz Town Hall, Laguna" loading="lazy"><figcaption>Santa Cruz Town Hall. Photo credit: [add photographer].</figcaption></figure>
+          <div class="card"><h3 class="h3">At a glance</h3>
+            <div class="kv">
+              <div><span>Location</span><b>Central Laguna, southeastern shore of Laguna de Bay</b></div>
+              <div><span>From Metro Manila</span><b>About 87 km southeast, via Calamba</b></div>
+              <div><span>Land area</span><b>About 3,860 hectares (around 2% of Laguna)</b></div>
+              <div><span>Barangays</span><b>26</b></div>
+              <div><span>Bordering</span><b>Lumban, Pagsanjan, Magdalena, Liliw, Pila and Laguna de Bay</b></div>
+              <div><span>Population</span><b>[Latest PSA census figure]</b></div>
+            </div></div>
+          <div class="card"><h3 class="h3">How the land is used</h3>
+            <div class="bar"><div>Agricultural<span>3,048.57 ha</span></div><i style="width:79%"></i></div>
+            <div class="bar"><div>Residential<span>381.97 ha</span></div><i style="width:10%"></i></div>
+            <div class="bar"><div>Roads<span>157.73 ha</span></div><i style="width:4%"></i></div>
+            <div class="bar"><div>Institutional<span>92.17 ha</span></div><i style="width:2.4%"></i></div>
+            <div class="bar"><div>Commercial<span>35.96 ha</span></div><i style="width:1%"></i></div>
+            <div class="bar"><div>Open space<span>31.27 ha</span></div><i style="width:.8%"></i></div></div>
+          <div class="card"><h3 class="h3">Vision and mission</h3>
+            <p style="margin:0;line-height:1.55"><b>Vision.</b> Members of the Sangguniang Bayan are role models through good conduct, calm speech, honest living and faithful performance of duty.</p>
+            <p style="margin:0;line-height:1.55"><b>Mission.</b> Deliver quality public service through laws on community welfare, health, finance, public order, good governance, infrastructure, markets, business, human rights, youth, cooperatives, agriculture, environment and land use.</p>
+            <p class="cap">Adapted from the Sangguniang Bayan website. Add the municipality's own vision and mission if different.</p></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Town history</b>Two or three short paragraphs: how the town began, the origin of its name, major events and what it is known for today. Source: municipal archive or local historian.</div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Map</b>A simple map of the 26 barangays, with the Municipal Hall marked. Tapping a barangay opens its page.</div>
+        </div>
+      </section>
+
+      <!-- 24 OFFICIALS -->
+      <section class="screen" id="s-officials" data-title="Municipal officials" data-group="Explore Santa Cruz" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#explore" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Municipal officials</h2></div><p>Elected leaders and department heads</p></div>
+        <div class="scroll" style="gap:12px">
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Fill from the official list</b>Names, photos and terms are not filled in until confirmed by the municipality. Use only photos the office has approved.</div>
+          <h4 class="h4">Executive</h4>
+          <div class="row"><div class="ph sq">Photo 1:1</div><div class="tx"><b>[Name], Municipal Mayor</b><span>[Term of office]  ·  [Office phone]</span></div></div>
+          <div class="row"><div class="ph sq">Photo 1:1</div><div class="tx"><b>[Name], Municipal Vice Mayor</b><span>Presiding officer of the Sangguniang Bayan  ·  [Term]</span></div></div>
+          <h4 class="h4">Sangguniang Bayan</h4>
+          <div class="row"><div class="ph sq">Photo 1:1</div><div class="tx"><b>[Name], Councilor</b><span>[Committee chairmanships]</span></div></div>
+          <div class="row"><div class="ph sq">Photo 1:1</div><div class="tx"><b>[Name], Councilor</b><span>[Committee chairmanships]</span></div></div>
+          <p class="cap">Repeat for every member, including the ex-officio members, in the order the municipality prefers.</p>
+          <h4 class="h4">Department heads</h4>
+          <div class="stackgap">
+            <div class="opt" style="cursor:default"><span class="tx"><b>Municipal Treasurer</b><span>[Name]</span></span></div>
+            <div class="opt" style="cursor:default"><span class="tx"><b>Municipal Civil Registrar</b><span>[Name]</span></span></div>
+            <div class="opt" style="cursor:default"><span class="tx"><b>Business Permits and Licensing (BPLO)</b><span>[Name]</span></span></div>
+            <div class="opt" style="cursor:default"><span class="tx"><b>Municipal Social Welfare and Development (MSWD)</b><span>[Name]</span></span></div>
+          </div>
+          <p class="cap">Also list: Mayor's Office (OM), OMAD, Budget, Accounting, Assessor, Engineering, Agriculture, Health, GSO, MDRRMO, MPDC, HRMO and Municipal Environment and Natural Resources office.</p>
+        </div>
+      </section>
+
+      <!-- 25 BARANGAYS -->
+      <section class="screen" id="s-barangays" data-title="Barangay directory" data-group="Explore Santa Cruz" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#explore" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Barangay directory</h2></div><p>26 barangays</p></div>
+        <div class="scroll" style="gap:8px">
+          <label class="searchbar" style="background:var(--sf);border:1px solid var(--ln)"><svg class="i s20" aria-hidden="true"><use href="#i-search"/></svg><input id="bq" type="search" placeholder="Search barangay" aria-label="Search barangay" style="flex:1;border:0;outline:0;background:transparent;font-size:15px;min-width:0"></label>
+          <div id="brgy-list" style="display:flex;flex-direction:column;gap:8px"></div>
+        </div>
+      </section>
+
+      <!-- 26 BARANGAY DETAIL -->
+      <section class="screen" id="s-barangay-detail" data-title="Barangay detail" data-group="Explore Santa Cruz" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#barangays" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Poblacion II</h2></div><p>Barangay profile (sample)</p></div>
+        <div class="scroll" style="gap:14px">
+          <div class="ph photo"><span class="ph-tag">Placeholder</span><b>Barangay hall photo, 16:9</b>Front of the barangay hall or a landmark in the barangay.</div>
+          <div class="card"><div class="kv">
+            <div><span>Barangay captain</span><b>[Name]</b></div>
+            <div><span>Contact</span><b>[Mobile or landline]</b></div>
+            <div><span>Barangay hall</span><b>[Street address]</b></div>
+            <div><span>Population</span><b>[Number]</b></div>
+            <div><span>Office hours</span><b>[Days and hours]</b></div>
+          </div></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Announcements from this barangay</b>Latest two or three notices posted by the barangay: schedules, assemblies, clean-ups.</div>
+          <div class="spacer"></div>
+          <a class="btn" href="#service-detail">Request Barangay Clearance</a>
+          <a class="btn ghost" href="#report">Report an issue here</a>
+        </div>
+      </section>
+
+      <section class="screen" id="s-library" data-title="Public documents" data-group="Explore Santa Cruz" hidden>
+<div class="hd"><div class="t"><a class="back" href="#explore" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Public documents</h2></div><p>Laws, forms, fees and disclosures</p></div><div class="strip"><div class="seg s4" role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-lib" data-tab="documents" checked>Laws</label><label><input class="sr" type="radio" name="tab-lib" data-tab="forms">Forms</label><label><input class="sr" type="radio" name="tab-lib" data-tab="charter">Charter</label><label><input class="sr" type="radio" name="tab-lib" data-tab="transparency">Transparency</label></div></div><div class="scroll" data-panel="documents" style="gap:10px">
+          <div class="seg"><a class="on" href="#library" data-open="documents" aria-current="page">Ordinances</a><a href="#library" data-open="documents" data-toast="Resolutions use the same layout as ordinances.">Resolutions</a></div>
+          <label class="searchbar" style="background:var(--sf);border:1px solid var(--ln)"><svg class="i s20" aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search by number, title or year" aria-label="Search documents" style="flex:1;border:0;outline:0;background:transparent;font-size:15px;min-width:0"></label>
+          <div class="row"><div class="tx"><b>Ordinance No. [number]</b><span>[Title of the ordinance]</span><span>Approved [date]  ·  Author [councilor]</span></div><button type="button" class="dl" aria-label="Download PDF" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="row"><div class="tx"><b>Ordinance No. [number]</b><span>[Title of the ordinance]</span><span>Approved [date]  ·  Author [councilor]</span></div><button type="button" class="dl" aria-label="Download PDF" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="row"><div class="tx"><b>Ordinance No. [number]</b><span>[Title of the ordinance]</span><span>Approved [date]  ·  Author [councilor]</span></div><button type="button" class="dl" aria-label="Download PDF" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Records from the Sangguniang Bayan</b>Each item needs a number, title, date approved, author and a PDF. Filters: year, type and topic. A plain-language summary of each ordinance would help residents.</div>
+        
+</div><div class="scroll" data-panel="forms" style="gap:10px">
+          <div class="filters" role="radiogroup" aria-label="Department">
+            <label class="chip"><input class="sr" type="radio" name="dep" checked>All departments</label><label class="chip"><input class="sr" type="radio" name="dep">Treasurer</label><label class="chip"><input class="sr" type="radio" name="dep">Assessor</label><label class="chip"><input class="sr" type="radio" name="dep">Civil Registrar</label><label class="chip"><input class="sr" type="radio" name="dep">BPLO</label><label class="chip"><input class="sr" type="radio" name="dep">Health</label><label class="chip"><input class="sr" type="radio" name="dep">MSWD</label><label class="chip"><input class="sr" type="radio" name="dep">Engineering</label>
+          </div>
+          <div class="row"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Application for Mayor's Permit</b><span>BPLO  ·  sample</span></div><button type="button" class="dl" aria-label="Download form" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="row"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Application for Birth Certificate Copy</b><span>Civil Registrar  ·  sample</span></div><button type="button" class="dl" aria-label="Download form" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="row"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Senior Citizen ID Application</b><span>MSWD  ·  sample</span></div><button type="button" class="dl" aria-label="Download form" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>List of official forms</b>Each row: form name, department and a PDF. The department filter uses the offices from the municipal site: OM, OMAD, Treasurer, Budget, Accounting, Assessor, Engineering, Agriculture, Civil Registrar, Health, BPLO, GSO, MDRRMO, MPDC, MSWD, HRMO and MEE.</div>
+        
+</div><div class="scroll" data-panel="charter" style="gap:10px">
+          <label class="searchbar" style="background:var(--sf);border:1px solid var(--ln)"><svg class="i s20" aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="Search a service" aria-label="Search a service" style="flex:1;border:0;outline:0;background:transparent;font-size:15px;min-width:0"></label>
+          <div class="filters" role="radiogroup" aria-label="Office">
+            <label class="chip"><input class="sr" type="radio" name="off2" checked>All offices</label><label class="chip"><input class="sr" type="radio" name="off2">Treasurer</label><label class="chip"><input class="sr" type="radio" name="off2">Assessor</label><label class="chip"><input class="sr" type="radio" name="off2">Civil Registrar</label><label class="chip"><input class="sr" type="radio" name="off2">BPLO</label><label class="chip"><input class="sr" type="radio" name="off2">Health</label><label class="chip"><input class="sr" type="radio" name="off2">MSWD</label><label class="chip"><input class="sr" type="radio" name="off2">Engineering</label><label class="chip"><input class="sr" type="radio" name="off2">Agriculture</label><label class="chip"><input class="sr" type="radio" name="off2">MDRRMO</label>
+          </div>
+          <a class="row" href="#service-detail"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Issuance of Barangay Clearance</b><span>Barangay Hall  ·  1 to 2 days  ·  sample</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#service-detail"><span class="tile a s44"><svg class="i s22" aria-hidden="true"><use href="#i-store"/></svg></span><div class="tx"><b>Renewal of Mayor's Permit</b><span>BPLO  ·  [processing time]  ·  sample</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#service-detail"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Copy of Birth Certificate</b><span>Civil Registrar  ·  [processing time]  ·  sample</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#pay"><span class="tile s44"><svg class="i s22" aria-hidden="true"><use href="#i-card"/></svg></span><div class="tx"><b>Payment of Real Property Tax</b><span>Treasurer  ·  [processing time]  ·  sample</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>One row per service in the official Citizen's Charter</b>Each service opens a detail page with: office, who may avail, requirements and where to get them, step-by-step procedure, fees, processing time and the person responsible. The Sangguniang Bayan site's charter list was empty when checked, so the PDF from the municipality is needed.</div>
+        
+</div><div class="scroll" data-panel="transparency" style="gap:12px">
+          <div class="card" style="flex-direction:row;align-items:center"><div class="ph sq">Seal image</div><p style="margin:0;line-height:1.5;font-size:13px">The Transparency Seal, a pearl in an open shell, stands for openness and transparency in local government.</p></div>
+          <a class="row" href="#library" data-open="documents"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Ordinances and resolutions</b><span>Linked to the Sangguniang Bayan records</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#library" data-open="charter"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-book"/></svg></span><div class="tx"><b>Citizen's Charter</b><span>Linked to the service standards</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Annual budget</b><span>[PDF link, fiscal year]</span></div><button type="button" class="dl" aria-label="Download" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Bids and awards</b><span>[Notices, results, procurement plan]</span></div><button type="button" class="dl" aria-label="Download" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Income and expenditure reports</b><span>[PDF link, quarter]</span></div><button type="button" class="dl" aria-label="Download" data-toast="Downloads are not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-download"/></svg></button></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Full Disclosure Policy items</b>List every document the municipality must post publicly, each with its latest PDF and date posted. Confirm the exact list with the municipal planning and records offices.</div>
+        
+</div>
+      </section>
+
+      <!-- 31 TOURISM -->
+      <section class="screen" id="s-tourism" data-title="Tourism and places" data-group="Explore Santa Cruz" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#explore" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Tourism and places</h2></div><p>Where to go, eat and stay</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-tr" data-tab="places" checked>Places</label><label><input class="sr" type="radio" name="tab-tr" data-tab="trail">Heritage trail</label></div></div><div class="scroll" data-panel="places" style="gap:12px">
+          <div class="ph photo"><span class="ph-tag">Placeholder</span><b>Featured place, 16:9 photo</b>The one place most visitors should see first, with its name and a one-line reason to go.</div>
+          <h4 class="h4">Places to visit</h4>
+          <div class="row"><div class="ph sq">Photo</div><div class="tx"><b>[Place name]</b><span>[One line: what it is, where it is, best time to visit]</span></div></div>
+          <div class="row"><div class="ph sq">Photo</div><div class="tx"><b>[Place name]</b><span>[One line: what it is, where it is, best time to visit]</span></div></div>
+          <div class="row"><div class="ph sq">Photo</div><div class="tx"><b>[Place name]</b><span>[One line: what it is, where it is, best time to visit]</span></div></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Where to eat and stay</b>Local restaurants, inns and resorts approved by the tourism office, each with address, contact number and price range.</div>
+          <div class="ph photo"><span class="ph-tag">Placeholder</span><b>Tourism map</b>A map with pins for each place and a Directions button that opens the phone's map app.</div>
+        </div>
+<div class="scroll" data-panel="trail" style="gap:14px">
+          <div class="card" id="trail-card"><div class="split"><h3 class="h3">Heritage walking trail</h3><span class="pill b2" id="trail-n">0 of 8</span></div><p class="sm mu" style="margin:0;line-height:1.55">Eight landmarks in the town center. Tick each one as you visit. Suggested order and walking times are to be set by the Tourism Office.</p><div class="bars" id="trail-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="trail">
+          <div class="stop" data-stop><div class="num">1</div><div class="body"><b style="font-size:15px">Immaculate Conception Parish Church</b><div class="ph sq" style="width:100%;height:104px">Photo: church facade</div><p class="sm" style="margin:0;line-height:1.55">Baroque church. The parish was founded on September 6, 1602 and the church was completed on December 8, 1608. It was burned in 1945 and rebuilt in 1948. Devotion to the Holy Guardian Angel began in 1678.</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Immaculate Conception Parish Church as visited">Visited</label></div></div></div>
+          <div class="stop" data-stop><div class="num">2</div><div class="body"><b style="font-size:15px">Santa Cruz Town Plaza</b><div class="ph sq" style="width:100%;height:104px">Photo: town plaza</div><p class="sm" style="margin:0;line-height:1.55">[One line about the plaza from the Tourism Office]</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Santa Cruz Town Plaza as visited">Visited</label></div></div></div>
+          <div class="stop" data-stop><div class="num">3</div><div class="body"><b style="font-size:15px">Rizal Monument</b><div class="ph sq" style="width:100%;height:104px">Photo: Rizal Monument</div><p class="sm" style="margin:0;line-height:1.55">[One line about the monument from the Tourism Office]</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Rizal Monument as visited">Visited</label></div></div></div>
+          <div class="stop" data-stop><div class="num">4</div><div class="body"><b style="font-size:15px">Escuela Pía building</b><div class="ph sq" style="width:100%;height:104px">Photo: Escuela Pía</div><p class="sm" style="margin:0;line-height:1.55">A Spanish-era school building. [Add its history from the Tourism Office]</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Escuela Pía building as visited">Visited</label></div></div></div>
+          <div class="stop" data-stop><div class="num">5</div><div class="body"><b style="font-size:15px">Cathedral of Our Lady of Maulawin</b><div class="ph sq" style="width:100%;height:104px">Photo: cathedral</div><p class="sm" style="margin:0;line-height:1.55">The Aglipayan cathedral. Its feast is celebrated every June 4.</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Cathedral of Our Lady of Maulawin as visited">Visited</label></div></div></div>
+          <div class="stop" data-stop><div class="num">6</div><div class="body"><b style="font-size:15px">Emilio Jacinto Shrine</b><div class="ph sq" style="width:100%;height:104px">Photo: shrine</div><p class="sm" style="margin:0;line-height:1.55">Shrine at the burial site of Emilio Jacinto, a leader of the Katipunan. [Add history from the Tourism Office]</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Emilio Jacinto Shrine as visited">Visited</label></div></div></div>
+          <div class="stop" data-stop><div class="num">7</div><div class="body"><b style="font-size:15px">Villa Valenzuela</b><div class="ph sq" style="width:100%;height:104px">Photo: Villa Valenzuela</div><p class="sm" style="margin:0;line-height:1.55">[One line about Villa Valenzuela from the Tourism Office]</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Villa Valenzuela as visited">Visited</label></div></div></div>
+          <div class="stop" data-stop><div class="num">8</div><div class="body"><b style="font-size:15px">Provincial Capitol of Laguna</b><div class="ph sq" style="width:100%;height:104px">Photo: Capitol</div><p class="sm" style="margin:0;line-height:1.55">The seat of the provincial government, based in Santa Cruz.</p><div class="two"><button type="button" class="btn ghost sm2" data-toast="Directions open your phone's map app (not part of this design preview).">Directions</button><label class="chip visit"><input class="sr" type="checkbox" data-visit aria-label="Mark Provincial Capitol of Laguna as visited">Visited</label></div></div></div>
+          </div>
+          <div class="ph photo"><span class="ph-tag">Placeholder</span><b>Trail map</b>A map with numbered pins for the eight stops, walking distance and time between stops, and a Directions button for each. Works offline once downloaded.</div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Audio guide</b>A one-minute recording for each stop in Filipino and English, read by a local guide.</div>
+        </div>
+      </section>
+
+      <section class="screen" id="s-events" data-title="Events and calendar" data-group="Explore Santa Cruz" hidden>
+<div class="hd"><div class="t"><a class="back" href="#explore" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Events and calendar</h2></div><p>Town events, deadlines and volunteering</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-ev" data-tab="events" checked>Events</label><label><input class="sr" type="radio" name="tab-ev" data-tab="deadlines">Deadlines</label><label><input class="sr" type="radio" name="tab-ev" data-tab="volunteer">Volunteer</label></div></div><div class="scroll" data-panel="events" style="gap:10px">
+          <div class="chips" role="radiogroup" aria-label="Event type"><label class="chip"><input class="sr" type="radio" name="ev" checked>All</label><label class="chip"><input class="sr" type="radio" name="ev">This week</label><label class="chip"><input class="sr" type="radio" name="ev">This month</label></div>
+          <div class="row"><div class="date">APR<b>04</b></div><div class="tx"><b>Kesong Puti Festival</b><span>April 4 to 11  ·  Town plaza and streets</span></div><span class="pill b2">Yearly</span></div>
+          <div class="row"><div class="date">JUN<b>04</b></div><div class="tx"><b>Feast of Our Lady of Maulawin</b><span>Cathedral of Our Lady of Maulawin</span></div><span class="pill b2">Yearly</span></div>
+          <div class="row"><div class="date">SEP<b>06</b></div><div class="tx"><b>Town founding anniversary</b><span>Separated from Lumban in 1602</span></div><span class="pill b2">Yearly</span></div>
+          <div class="row"><div class="date">DEC<b>08</b></div><div class="tx"><b>Feast of the Immaculate Conception</b><span>Immaculate Conception Parish Church</span></div><span class="pill b2">Yearly</span></div>
+          <p class="sm mu" style="margin:0">Dates come from public sources and need to be confirmed by the Municipal Tourism Office.</p>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Town calendar</b>The annual town fiesta, festivals, sports, medical missions and community events. Each event: name, date, time, venue, description and a Remind me button. The municipal site has an archive calendar that was empty when checked.</div>
+        
+</div><div class="scroll" data-panel="deadlines" style="gap:12px">
+          <h4 class="h4">December 2026</h4>
+          <div class="row"><span class="tile a s44"><b style="font-size:15px">05</b></span><div class="tx"><b>Public poll closes</b><span>Have your say</span></div></div>
+          <div class="row"><span class="tile r s44"><b style="font-size:15px">20</b></span><div class="tx"><b>[Tax payment deadline]</b><span>Confirm date with the Treasurer</span></div></div>
+          <div class="row"><span class="tile s44"><b style="font-size:15px">31</b></span><div class="tx"><b>Mayor's Permit validity ends</b><span>Renew before January</span></div></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Full calendar</b>A month grid with colored dots for deadlines, holidays and events, plus Add to my phone calendar.</div>
+
+        
+</div><div class="scroll" data-panel="volunteer" style="gap:12px">
+          <div class="card"><span class="pill g">Open  ·  Dec 6</span><b style="font-size:15px">Shoreline clean-up</b><span class="sm mu">Meet at [location], 6:00 AM. 24 of 60 slots taken.</span><div class="bars"><i class="on"></i><i class="on"></i><i></i><i></i></div><button type="button" class="btn sm2" data-toast="You are signed up. A reminder will be sent a day before.">Sign me up</button></div>
+          <div class="card"><span class="pill b2">Open  ·  Dec 13</span><b style="font-size:15px">[Drive name]</b><span class="sm mu">[Place and time]</span><button type="button" class="btn ghost sm2" data-toast="You are signed up.">Sign me up</button></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Volunteer hours</b>A record of drives joined and a certificate of participation residents can download.</div>
+
+        
+</div>
+      </section>
+
+      <!-- ================= EXTRA SCREENS AND STATES ================= -->
+
+      <!-- 35 RATE -->
+      <section class="screen" id="s-rate" data-title="Rate your experience" data-group="Requests and payments" hidden>
+        <div class="hd"><div class="t"><a class="back" href="#request-detail" aria-label="Back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></a><h2>Rate your experience</h2></div><p>Barangay Clearance  ·  Ref SC-2026-004187</p></div>
+        <div class="scroll" style="gap:16px">
+          <h3 class="h3" style="text-align:center;margin-top:8px">How was this service?</h3>
+          <div class="stars" data-stars role="group" aria-label="Rating">
+            <button type="button" class="on" aria-label="1 star"><svg class="i s32" aria-hidden="true"><use href="#i-star"/></svg></button><button type="button" class="on" aria-label="2 stars"><svg class="i s32" aria-hidden="true"><use href="#i-star"/></svg></button><button type="button" class="on" aria-label="3 stars"><svg class="i s32" aria-hidden="true"><use href="#i-star"/></svg></button><button type="button" class="on" aria-label="4 stars"><svg class="i s32" aria-hidden="true"><use href="#i-star"/></svg></button><button type="button" aria-label="5 stars"><svg class="i s32" aria-hidden="true"><use href="#i-star"/></svg></button>
+          </div>
+          <div class="chips" style="justify-content:center"><label class="chip"><input class="sr" type="checkbox" checked>Fast</label><label class="chip"><input class="sr" type="checkbox">Easy to use</label><label class="chip"><input class="sr" type="checkbox">Helpful staff</label><label class="chip"><input class="sr" type="checkbox">Clear steps</label><label class="chip"><input class="sr" type="checkbox">Too slow</label></div>
+          <label class="field"><span>Anything we should improve? (optional)</span><textarea class="inp" id="fb"></textarea></label>
+          <div class="spacer"></div>
+          <a class="btn" href="#home" data-toast="Thank you for your feedback.">Send feedback</a>
+          <a href="#home" style="text-align:center;color:var(--pl);font-weight:600;font-size:13px;padding:14px 2px">Skip for now</a>
+        </div>
+      </section>
+
+      <section class="screen" id="s-track" data-title="Track a request" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#welcome" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Track a request</h2></div><p>No account needed</p></div>        <div class="scroll" style="gap:12px">
+
+          <label class="field"><span>Reference number</span><input class="inp" type="text" placeholder="e.g. SC-2026-004187" id="trk-in"></label>
+          <button type="button" class="btn" id="trk-go"><svg class="i s20" aria-hidden="true"><use href="#i-search"/></svg>Check status</button>
+          <div id="trk-res" hidden style="display:none;flex-direction:column;gap:12px">
+            <div class="card"><div class="split"><div><b style="font-size:15px">Barangay Clearance</b><div class="sm mu">Ref SC-2026-004187</div></div><span class="pill">Processing</span></div>
+              <div class="card tl" style="border:0;padding:0">
+                <div><span class="dot ok"><svg class="i s16" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Submitted</b><span>Nov 24, 9:12 AM</span></div></div>
+                <div><span class="dot ok"><svg class="i s16" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Payment received</b><span>Nov 24, 9:15 AM</span></div></div>
+                <div><span class="dot cur"></span><div><b>Under review</b><span>Barangay Secretary</span></div></div>
+                <div class="wait"><span class="dot"></span><div><b>Ready for pickup</b><span>Estimated Nov 28</span></div></div>
+              </div></div>
+            <a class="btn ghost" href="#signin">Sign in for full details</a>
+          </div>
+          <p class="sm mu" style="margin:0">Only the status is shown here. Personal details need a signed-in, verified account.</p>
+          <div class="card tip"><span class="kick">Where to find your reference number</span><ul><li>On the SMS or email we sent after you submitted</li><li>On your payment receipt</li><li>In My requests, if you have an account</li></ul></div>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-business" data-title="Business permit" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Business permit</h2></div><p>New application or renewal</p></div>        <div class="scroll" style="gap:12px">
+
+          <div class="seg"><label><input class="sr" type="radio" name="bp" checked>New</label><label><input class="sr" type="radio" name="bp">Renewal</label></div>
+          <div class="card"><h3 class="h3">Steps</h3>
+            <ol class="stp">
+              <li><b>Clear the barangay</b><span>Barangay business clearance from where the business is located.</span></li>
+              <li><b>Get the zoning and sanitary clearances</b><span>Zoning office and Municipal Health Office.</span></li>
+              <li><b>Fill in the application</b><span>Business details, address, capital or gross sales.</span></li>
+              <li><b>Assessment and payment</b><span>BPLO computes fees; pay online or at the Treasurer.</span></li>
+              <li><b>Claim the Mayor's Permit</b><span>Pick up at BPLO or download the digital copy.</span></li>
+            </ol></div>
+          <h4 class="h4">Requirements checklist</h4>
+          <label class="opt"><input class="sr" type="checkbox"><span class="tx"><b>DTI / SEC / CDA registration</b><span>Photocopy of the certificate</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="checkbox"><span class="tx"><b>Barangay business clearance</b><span>Issued by the barangay</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="checkbox"><span class="tx"><b>Lease contract or land title</b><span>Place of business proof</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="checkbox"><span class="tx"><b>Fire safety inspection certificate</b><span>Bureau of Fire Protection</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Official requirements and fees</b>Replace this checklist with the exact requirements, fees and processing times from the current Citizen's Charter of the Business Permits and Licensing Office.</div>
+          <a class="btn" href="#request">Start application</a>
+          <a class="btn ghost" href="#visit" data-open="queue">Or get a queue number</a>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-tax" data-title="Real property tax" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Real property tax</h2></div><p>Check what you owe and pay online</p></div>        <div class="scroll" style="gap:12px">
+
+          <label class="field"><span>Tax Declaration Number (TDN)</span><input class="inp" type="text" placeholder="e.g. 018-00123" id="tax-in"></label>
+          <label class="field"><span>Tax year</span><select class="inp" ><option>2026</option><option>2025</option><option>2024</option></select></label>
+          <button type="button" class="btn" id="tax-go">Compute amount due</button>
+          <div id="tax-res" hidden style="display:none;flex-direction:column;gap:12px">
+            <div class="card kv"><div><span>Owner</span><b>[Property owner name]</b></div><div><span>Location</span><b>Brgy. Poblacion II</b></div><div><span>Assessed value</span><b>₱ 480,000</b></div></div>
+            <div class="card kv"><div><span>Basic tax (1%)</span><b>₱ 4,800.00</b></div><div><span>Special Education Fund (1%)</span><b>₱ 4,800.00</b></div><div><span>Early-payment discount (sample)</span><b style="color:var(--ok)">- ₱ 1,920.00</b></div><div class="tot"><span>Total due</span><b>₱ 7,680.00</b></div></div>
+            <a class="btn" href="#pay">Pay now</a>
+          </div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Official rates and schedule</b>Amounts above are a sample. Replace with the Municipal Treasurer's real rates, discount window (usually for early or advance payment) and penalty rules.</div>
+          <div class="card tip"><span class="kick">Where to find your TDN</span><ul><li>On your tax declaration or last tax receipt</li><li>At the Municipal Assessor's Office</li><li>In your account, once your property is linked</li></ul></div>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-social" data-title="Social welfare" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Social welfare</h2></div><p>MSWD programs and IDs</p></div>        <div class="scroll" style="gap:12px">
+<a class="row" href="#eligibility" style="border-color:var(--ac)"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-check"/></svg></span><div class="tx"><b>Am I eligible?</b><span>4 quick questions, see programs for you</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#assistance"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-users"/></svg></span><div class="tx"><b>Request financial or medical assistance</b><span>Letter of guarantee, burial, transport aid</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#assistance"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-id"/></svg></span><div class="tx"><b>Senior Citizen ID</b><span>Apply or renew an OSCA ID</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#assistance"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-id"/></svg></span><div class="tx"><b>PWD ID</b><span>Apply or renew a Persons with Disability ID</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#assistance"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-heart"/></svg></span><div class="tx"><b>Solo Parent ID</b><span>Benefits and application</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#assistance"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Certificate of Indigency</b><span>For scholarships, hospital and legal aid</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><div class="ph"><span class="ph-tag">Placeholder</span><b>Other programs</b>Scholarships, 4Ps updates, social pension schedule, day care and youth programs. Add each as a row with a short description.</div>
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-assistance" data-title="Apply for assistance" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#social" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Apply for assistance</h2><button type="button" class="draft" data-toast="Draft saved. Finish it later from My requests.">Save draft</button></div><p>About 3 minutes</p></div>        <div class="scroll" style="gap:12px">
+
+          <p class="stepnote"><b>Step 2 of 3</b> · Your situation · about 2 min left</p>
+          <div class="bars"><i class="on"></i><i class="on"></i><i></i></div>
+          <label class="field"><span>What do you need?</span><select class="inp" ><option>Medical assistance</option><option>Burial assistance</option><option>Senior Citizen ID</option><option>PWD ID</option><option>Solo Parent ID</option><option>Certificate of Indigency</option></select></label>
+          <label class="field"><span>Full name of beneficiary</span><input class="inp" type="text" placeholder="Last name, first name" ></label>
+          <label class="field"><span>Contact number</span><input class="inp" type="tel" placeholder="09XX XXX XXXX" ></label>
+          <label class="field"><span>Short explanation</span><textarea class="inp" placeholder="Tell the MSWD about your situation"></textarea></label>
+          <button type="button" class="chip q" data-toast="Photo upload is not part of this design preview."><svg class="i s16" aria-hidden="true"><use href="#i-camera"/></svg>&nbsp;Attach supporting documents</button>
+          <div class="spacer"></div>
+          <a class="btn" href="#pay-success" data-toast="Application sent to MSWD.">Submit application</a>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-health" data-title="Health services" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Health services</h2></div><p>Municipal Health Office and barangay health centers</p></div>        <div class="scroll" style="gap:12px">
+<a class="row" href="#visit" data-open="book"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-cal"/></svg></span><div class="tx"><b>Book a check-up</b><span>Pick a slot at the Rural Health Unit</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#request"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Health certificate</b><span>For work, school or business permit</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#health"><span class="tile r"><svg class="i s22" aria-hidden="true"><use href="#i-heart"/></svg></span><div class="tx"><b>Vaccination schedule</b><span>Children, adults, flu and booster days</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#health"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-pin"/></svg></span><div class="tx"><b>Find a health center</b><span>Barangay health stations and hours</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><div class="ph"><span class="ph-tag">Placeholder</span><b>Schedules and programs</b>Weekly clinic schedule per barangay, vaccination calendar, maternal care, dental and family planning programs, and the free medicine pick-up list.</div><div class="ph"><span class="ph-tag">Placeholder</span><b>Health advisories</b>Dengue, flu and other advisories from the Municipal Health Office, linked to the Alerts screen.</div>
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-hazards" data-title="Disaster readiness" data-group="Government services" hidden>
+<div class="hd" style="background:var(--no-s)"><div class="t"><a class="back" href="#emergency" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Disaster readiness</h2></div><p>MDRRMO weather, flood and evacuation info</p></div>        <div class="scroll" style="gap:12px">
+
+          <div class="card"><div class="split"><b>Laguna de Bay water level</b><span class="pill g">Normal</span></div>
+            <div class="meter"><i style="width:34%"></i></div>
+            <div class="sm mu">Sample: 11.2 m. Alert levels: Normal, Watch, Warning, Danger.</div></div>
+          <div class="card"><div class="split"><b>Weather today</b><span class="pill b2">Partly cloudy</span></div>
+            <div class="ph"><span class="ph-tag">Placeholder</span><b>Weather feed</b>Local forecast, rainfall warning color (Yellow, Orange, Red) and typhoon wind signal if any, from PAGASA.</div></div>
+          <h4 class="h4">Evacuation centers</h4>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-bldg"/></svg></span><div class="tx"><b>[Evacuation center name]</b><span>[Barangay]  ·  Capacity [number]  ·  Open / Closed</span></div><a class="callbtn" href="#hazards" data-toast="Directions open the phone map in the real app.">Map</a></div>
+          <div class="row"><span class="tile g s44"><svg class="i s22" aria-hidden="true"><use href="#i-bldg"/></svg></span><div class="tx"><b>[Evacuation center name]</b><span>[Barangay]  ·  Capacity [number]  ·  Open / Closed</span></div><a class="callbtn" href="#hazards" data-toast="Directions open the phone map in the real app.">Map</a></div>
+          <div class="ph photo"><span class="ph-tag">Placeholder</span><b>Hazard map</b>Flood-prone and landslide-prone areas of Santa Cruz as a map the resident can zoom, with their own barangay highlighted.</div>
+          <h4 class="h4">Go-bag checklist</h4>
+          <label class="opt"><input class="sr" type="checkbox" checked><span class="tx"><b>Water, food and medicine for 3 days</b></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="checkbox"><span class="tx"><b>Flashlight, radio and power bank</b></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="checkbox"><span class="tx"><b>IDs and documents in a waterproof bag</b></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <a class="btn danger" href="#emergency"><svg class="i s20" aria-hidden="true"><use href="#i-call"/></svg>Emergency hotlines</a>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-garbage" data-title="Waste collection" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Waste collection</h2></div><p>Find your pick-up days</p></div>        <div class="scroll" style="gap:12px">
+
+          <label class="field"><span>Your barangay</span><select class="inp" id="gb-sel"></select></label>
+          <div class="card" id="gb-card"><div class="split"><b id="gb-name">Alipit</b><span class="pill g">Next: Tomorrow</span></div>
+            <div class="wk" id="gb-wk"></div>
+            <div class="sm mu" id="gb-txt">Biodegradable: Mon and Thu. Non-biodegradable: Tue. Recyclables: Fri.</div></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Official schedule</b>Replace the sample days with the Municipal Environment and Natural Resources Office schedule per barangay, plus the collection time window.</div>
+          <h4 class="h4">Segregation guide</h4>
+          <div class="row"><span class="tile g s40"><svg class="i s20" aria-hidden="true"><use href="#i-leaf"/></svg></span><div class="tx"><b>Biodegradable</b><span>Food scraps, leaves, peelings</span></div></div>
+          <div class="row"><span class="tile r s40"><svg class="i s20" aria-hidden="true"><use href="#i-alert"/></svg></span><div class="tx"><b>Non-biodegradable</b><span>Plastic wrappers, sachets, styrofoam</span></div></div>
+          <div class="row"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-grid"/></svg></span><div class="tx"><b>Recyclable</b><span>Paper, glass, metal, clean plastic bottles</span></div></div>
+          <a class="btn ghost" href="#report">Report a missed collection</a>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-livelihood" data-title="Jobs and livelihood" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Jobs and livelihood</h2></div><p>Vacancies, farmers and fisherfolk, training</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-lv" data-tab="jobs" checked>Jobs</label><label><input class="sr" type="radio" name="tab-lv" data-tab="farm">Farmers and fisherfolk</label></div></div><div class="scroll" data-panel="jobs" style="gap:10px">
+          <div class="chips" role="radiogroup" aria-label="Job type"><label class="chip"><input class="sr" type="radio" name="jf" data-jf="all" checked>All</label><label class="chip"><input class="sr" type="radio" name="jf" data-jf="hall">Municipal Hall</label><label class="chip"><input class="sr" type="radio" name="jf" data-jf="peso">Local employers</label><label class="chip"><input class="sr" type="radio" name="jf" data-jf="fair">Job fairs</label><label class="chip"><input class="sr" type="radio" name="jf" data-jf="intern">Students</label></div>
+          <div class="card job" data-cat="hall"><div class="split"><div><b style="font-size:15px">[Position title]</b><div class="sm mu">[Office]  ·  Salary Grade [number]</div></div><span class="pill">Open</span></div><div class="sm mu">Deadline: [date]</div>
+            <details class="more"><summary>Qualifications and how to apply</summary><ul><li>Qualifications: [education, training, experience and eligibility from the notice]</li><li>Documents needed: [list from the notice]</li><li>Where to apply: [office, address and hours]</li><li>Plantilla item number: [number]</li></ul></details>
+            <div class="two"><button type="button" class="btn ghost sm2" data-toast="Applications are not part of this design preview.">How to apply</button><button type="button" class="btn ghost sm2 save" data-save aria-pressed="false" data-toast="Job saved"><svg class="i s18" aria-hidden="true"><use href="#i-star"/></svg><span>Save</span></button></div></div>
+          <div class="card job" data-cat="hall"><div class="split"><div><b style="font-size:15px">[Position title]</b><div class="sm mu">[Office]  ·  Salary Grade [number]</div></div><span class="pill">Open</span></div><div class="sm mu">Deadline: [date]</div>
+            <details class="more"><summary>Qualifications and how to apply</summary><ul><li>Qualifications: [education, training, experience and eligibility from the notice]</li><li>Documents needed: [list from the notice]</li><li>Where to apply: [office, address and hours]</li><li>Plantilla item number: [number]</li></ul></details>
+            <div class="two"><button type="button" class="btn ghost sm2" data-toast="Applications are not part of this design preview.">How to apply</button><button type="button" class="btn ghost sm2 save" data-save aria-pressed="false" data-toast="Job saved"><svg class="i s18" aria-hidden="true"><use href="#i-star"/></svg><span>Save</span></button></div></div>
+          <div class="card job" data-cat="peso"><div class="split"><div><b style="font-size:15px">[Job title]</b><div class="sm mu">[Employer name]  ·  [Barangay]</div></div><span class="pill b2">Hiring</span></div><div class="sm mu">Posted by the PESO  ·  Apply by [date]</div>
+            <details class="more"><summary>Qualifications and how to apply</summary><ul><li>Qualifications: [education, training, experience and eligibility from the notice]</li><li>Documents needed: [list from the notice]</li><li>Where to apply: [office, address and hours]</li></ul></details>
+            <div class="two"><button type="button" class="btn ghost sm2" data-toast="Applications are not part of this design preview.">How to apply</button><button type="button" class="btn ghost sm2 save" data-save aria-pressed="false" data-toast="Job saved"><svg class="i s18" aria-hidden="true"><use href="#i-star"/></svg><span>Save</span></button></div></div>
+          <div class="card job fairc" data-cat="fair"><span class="pill a">Job fair</span><b style="font-size:15px">[Job fair name]</b><div class="sm mu">[Date]  ·  [Time]  ·  [Venue]</div><div class="sm">[Number] employers, [number] vacancies. Bring [documents to bring].</div><button type="button" class="btn sm2" data-toast="A reminder will be sent a day before.">Remind me</button></div>
+          <div class="card job" data-cat="intern"><span class="pill g">Students</span><b style="font-size:15px">SPES and Government Internship Program</b><div class="sm mu">Summer and school-break work for students and out-of-school youth. Application period: [dates]</div><button type="button" class="btn ghost sm2" data-toast="Applications are not part of this design preview.">How to apply</button></div>
+          <div class="empty-note sm mu" id="jf-empty" hidden>No openings in this group right now.</div>
+          <div class="card" id="peso-card"><div class="split"><div style="display:flex;gap:10px;align-items:center"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-users"/></svg></span><div><b style="font-size:15px">Public Employment Service Office</b><div class="sm mu">PESO, Municipal Hall</div></div></div></div><div class="kv"><div><span>Office hours</span><b>[Days and hours]</b></div><div><span>Phone</span><b>[Number]</b></div><div><span>Services</span><b>Job matching, referrals, job fairs, career talks</b></div></div></div>
+          <label class="row" style="width:100%"><div class="tx"><b>Job alerts</b><span>Tell me when new jobs are posted</span></div><span class="sw"><input class="sr" type="checkbox" aria-label="Job alerts" data-toast="Job alerts are not part of this design preview."></span></label>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Vacancy notices from HRMO and PESO</b>Each notice: position, plantilla item number, qualifications, documents needed, where and how to apply, and the deadline. Local employers need a short employer form to post.</div>
+
+<h4 class="h4">National programs (via eGovPH and DOLE)</h4>
+<a class="row" href="https://philjobnet.gov.ph/" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-dole.png" alt="DOLE" width="40" height="40"></span><div class="tx"><b>DOLE job search</b><span>National job listings</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.dole.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>SPES</b><span>Special Program for Employment of Students</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.dole.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>Government Internship Program</b><span>Short internships in government</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.dole.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-dole.png" alt="DOLE" width="40" height="40"></span><div class="tx"><b>DOLE Integrated Livelihood Program</b><span>Starter kits and training</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a>
+</div><div class="scroll" data-panel="farm" style="gap:12px">
+<a class="row" href="#livelihood"><span class="tile g"><svg class="i s22" aria-hidden="true"><use href="#i-leaf"/></svg></span><div class="tx"><b>Register as farmer or fisherfolk</b><span>RSBSA and FishR registry</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#livelihood"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-store"/></svg></span><div class="tx"><b>Market stall and vendor permits</b><span>Public market rentals and vendor ID</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#livelihood"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-brief"/></svg></span><div class="tx"><b>Livelihood training</b><span>TESDA and municipal skills programs</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#livelihood" data-open="jobs"><span class="tile r"><svg class="i s22" aria-hidden="true"><use href="#i-brief"/></svg></span><div class="tx"><b>Job openings</b><span>Municipal and partner employers</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><div class="ph"><span class="ph-tag">Placeholder</span><b>Program details</b>Seed and fertilizer distribution, fingerling dispersal, fishing-ground rules for Laguna de Bay, and schedules from the Municipal Agriculture Office.</div>
+        
+</div>
+      </section>
+
+      <section class="screen" id="s-consult" data-title="Public consultation" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#explore" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Have your say</h2></div><p>Polls and public hearings</p></div>        <div class="scroll" style="gap:12px">
+
+          <div class="card"><span class="pill">Open poll  ·  closes Dec 5</span>
+            <b style="font-size:15px">What should the town prioritize next year?</b>
+            <label class="opt"><input class="sr" type="radio" name="poll" checked><span class="tx"><b>Road repair</b><span>Barangay and farm-to-market roads</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="opt"><input class="sr" type="radio" name="poll"><span class="tx"><b>Flood control</b><span>Drainage along the lake shoreline</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="opt"><input class="sr" type="radio" name="poll"><span class="tx"><b>Health centers</b><span>More staff and medicine</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label><label class="opt"><input class="sr" type="radio" name="poll"><span class="tx"><b>Livelihood</b><span>Training and small business support</span></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+            <button type="button" class="btn sm2" data-toast="Vote recorded. Results show after the poll closes.">Submit my vote</button></div>
+          <div class="card"><span class="pill b2">Public hearing</span><b>Proposed ordinance: [Title]</b><span class="sm mu">Sangguniang Bayan session hall  ·  [Date and time]</span><div class="two"><a class="btn ghost sm2" href="#library" data-open="documents">Read draft</a><button type="button" class="btn ghost sm2" data-toast="Reminder set.">Remind me</button></div></div>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Past results</b>Closed polls with the final tally and what the municipality did about it, to show residents their input counts.</div>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-privacy" data-title="Privacy and notifications" data-group="Account" hidden>
+<div class="hd"><div class="t"><a class="back" href="#profile" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Privacy and notifications</h2></div><p>What we send you and what we keep</p></div><div class="strip"><div class="seg " role="radiogroup" aria-label="Sections"><label><input class="sr" type="radio" name="tab-pv" data-tab="notifications" checked>Notifications</label><label><input class="sr" type="radio" name="tab-pv" data-tab="privacy">Privacy</label></div></div><div class="scroll" data-panel="notifications" style="gap:14px">
+          <label class="field"><span>Get advisories for</span><select class="inp" id="nb"><option>All barangays</option><option selected>Poblacion II</option><option>Other barangay</option></select></label>
+          <h3 class="h3" style="font-size:14px">What to send</h3>
+          <div class="resbox">
+            <label class="opt" style="cursor:default"><span class="tx"><b>Emergencies and advisories</b><span>Typhoons, floods, water and power interruptions</span></span><span class="sw"><input class="sr" type="checkbox" checked aria-label="Emergencies and advisories"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>Request updates</b><span>Status changes, pickup codes, missing documents</span></span><span class="sw"><input class="sr" type="checkbox" checked aria-label="Request updates"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>Payments and receipts</b><span>Confirmations and reminders</span></span><span class="sw"><input class="sr" type="checkbox" checked aria-label="Payments and receipts"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>News and events</b><span>Announcements and town activities</span></span><span class="sw"><input class="sr" type="checkbox" aria-label="News and events"></span></label>
+          </div>
+          <h3 class="h3" style="font-size:14px">How to send</h3>
+          <div class="resbox">
+            <label class="opt" style="cursor:default"><span class="tx"><b>Push notification</b></span><span class="sw"><input class="sr" type="checkbox" checked aria-label="Push notification"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>Text message (SMS)</b><span>Recommended for emergencies and weak signal</span></span><span class="sw"><input class="sr" type="checkbox" checked aria-label="Text message"></span></label>
+            <label class="opt" style="cursor:default"><span class="tx"><b>Email</b></span><span class="sw"><input class="sr" type="checkbox" aria-label="Email"></span></label>
+          </div>
+        
+</div><div class="scroll" data-panel="privacy" style="gap:12px">
+          <div class="card"><b>What we collect</b><span class="sm mu">Name, address, contact number and ID photo, only to deliver the services you request. Placeholder text: have the municipal data protection officer review this wording.</span></div>
+          <label class="row"><div class="tx"><b>Share my location with reports</b><span>Used to send crews to the right place</span></div><span class="sw"><input class="sr" type="checkbox" checked></span></label>
+                    <label class="row"><div class="tx"><b>Help improve the app</b><span>Anonymous usage statistics</span></div><span class="sw"><input class="sr" type="checkbox"></span></label>
+          <a class="row" href="#library" data-open="documents"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-book"/></svg></span><div class="tx"><b>Privacy notice and terms</b><span>Full text</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <button type="button" class="btn ghost" data-toast="A copy of your data would be emailed in the real app."><svg class="i s18" aria-hidden="true"><use href="#i-download"/></svg>Download my data</button>
+          <button type="button" class="btn danger" data-toast="Account deletion needs a confirmation step in the real app.">Delete my account</button>
+          <p class="sm mu" style="margin:0">Data Protection Officer: [Name and contact]</p>
+
+        
+</div>
+      </section>
+
+      <section class="screen" id="s-news-detail" data-title="News article" data-group="Community" hidden>
+<div class="hd"><div class="t"><a class="back" href="#alerts" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>News</h2></div><p>Municipal Hall</p></div>        <div class="scroll" style="gap:12px">
+
+          <div class="ph photo"><span class="ph-tag">Placeholder</span><b>Cover photo, 16:9</b>One photo for the story, with a caption and photo credit.</div>
+          <span class="pill g">Environment  ·  Nov 22, 2026</span>
+          <h3 class="h3" style="font-size:20px">Clean-up drive along the Laguna de Bay shoreline</h3>
+          <p style="margin:0;line-height:1.6">Sample paragraph. The article body goes here: who is involved, where and when, and what residents can do. Keep paragraphs short for phone reading.</p>
+          <p style="margin:0;line-height:1.6">Second sample paragraph. Add the contact person and a link to sign up as a volunteer.</p>
+          <div class="two"><button type="button" class="btn ghost sm2" data-toast="Sharing opens the phone share sheet in the real app."><svg class="i s16" aria-hidden="true"><use href="#i-send"/></svg>Share</button><button type="button" class="btn ghost sm2" data-toast="Saved to your bookmarks."><svg class="i s16" aria-hidden="true"><use href="#i-star"/></svg>Save</button></div>
+          <h4 class="h4">Related</h4>
+          <a class="row" href="#alerts"><span class="tile a s44"><svg class="i s22" aria-hidden="true"><use href="#i-alert"/></svg></span><div class="tx"><b>Water interruption in Poblacion</b><span>Advisory</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-onboarding" data-title="Onboarding" data-group="Get started">
+        <div class="scroll" style="gap:14px">
+
+          <a href="#signin" class="mu" style="align-self:flex-end;font-weight:600;padding:6px 0">Skip</a>
+          <div class="ob-track" id="ob-track" aria-label="Intro slides, swipe to continue"><div class="ob-s" data-i="0"><div class="art-il ob-art"><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: a document with a check mark"><ellipse class="a" cx="100" cy="86" rx="70" ry="66"/><rect class="w" x="64" y="24" width="72" height="98" rx="8"/><path class="s" d="M78 50h44M78 66h44M78 82h26"/><circle class="c" cx="128" cy="106" r="20"/><path class="k" d="m119 106 6 6 11-13"/><path class="c" transform="translate(142 22) scale(1.1)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="b" transform="translate(40 56) scale(0.7)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div><h3 class="h3" style="font-size:22px;text-align:center">Request documents online</h3><p class="mu" style="margin:0;text-align:center;line-height:1.55">Certificates, clearances and permits without long lines.</p></div><div class="ob-s" data-i="1"><div class="art-il ob-art"><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: a phone showing a card payment"><ellipse class="a" cx="100" cy="86" rx="70" ry="66"/><rect class="w" x="68" y="16" width="64" height="118" rx="12"/><rect class="b" x="78" y="42" width="44" height="28" rx="6"/><path class="cl" d="M84 58h14"/><text x="100" y="104" text-anchor="middle" class="tx2">&#8369;80</text><circle class="c" cx="142" cy="108" r="17"/><path class="k" d="m134 108 5 5 9-11"/><path class="c" transform="translate(36 34) scale(0.9)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="b" transform="translate(150 30) scale(0.6)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div><h3 class="h3" style="font-size:22px;text-align:center">Pay safely</h3><p class="mu" style="margin:0;text-align:center;line-height:1.55">GCash, Maya, bank transfer or over the counter, with instant receipts.</p></div><div class="ob-s" data-i="2"><div class="art-il ob-art"><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: a map pin and a speech bubble"><ellipse class="a" cx="100" cy="86" rx="70" ry="66"/><path class="c st" d="M92 28c-20 0-34 14-34 33 0 24 34 58 34 58s34-34 34-58c0-19-14-33-34-33z"/><circle class="w" cx="92" cy="61" r="12"/><rect class="w" x="122" y="26" width="52" height="34" rx="11"/><path class="w" d="M134 60l-4 12 14-12z"/><path class="s" d="M134 43h.1M148 43h.1M162 43h.1" stroke-width="5"/><path class="b" transform="translate(34 96) scale(0.8)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div><h3 class="h3" style="font-size:22px;text-align:center">Be heard and stay informed</h3><p class="mu" style="margin:0;text-align:center;line-height:1.55">Report problems with a photo and get official alerts for your barangay.</p></div></div>
+          <div class="dots" id="ob-dots"><i class="on"></i><i></i><i></i></div>
+          <div class="spacer"></div>
+          <button type="button" class="btn" id="ob-next">Next</button>
+
+        </div>
+      </section>
+
+      <section class="screen" id="s-wallet" data-title="My IDs" data-group="Account" hidden>
+<div class="hd"><div class="t"><a class="back" href="#profile" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>My IDs</h2></div><p>Your Santa Cruz ID and links to national IDs</p></div><div class="scroll" style="gap:12px">
+          <div class="idcard"><img class="idwm" src="assets/seal.png" alt="" aria-hidden="true"><div class="split"><b class="idb"><img src="assets/seal.png" alt="" width="28" height="28">Municipality of Santa Cruz</b><span class="pill g">Verified</span></div>
+            <div class="idrow"><div class="ph sq">Photo</div><div><b style="font-size:18px">JUAN DELA CRUZ</b><div class="sm" style="opacity:.85">Poblacion II  ·  ID No. SC-RES-000123</div><div class="sm" style="opacity:.85">Valid until Dec 31, 2027</div></div></div>
+            <div class="qr" style="align-self:center;background-color:#fff;color:#12222B">QR code</div><div class="idfoot"><span>Republic of the Philippines</span><span>Province of Laguna</span></div></div>
+          <p class="sm mu" style="margin:0">Staff scan the code to confirm you are a verified resident. It refreshes every minute so screenshots cannot be reused.</p>
+          <h4 class="h4">Local IDs from the Municipal Hall</h4>
+<a class="row" href="#assistance"><span class="tile a"><svg class="i s22" aria-hidden="true"><use href="#i-id"/></svg></span><div class="tx"><b>Senior Citizen ID</b><span>Issued by MSWD · apply or renew</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#assistance"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-id"/></svg></span><div class="tx"><b>PWD ID</b><span>Issued by MSWD · apply or renew</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+<h4 class="h4">National IDs (from eGovPH)</h4>
+<p class="sm mu" style="margin:0">Open your national IDs in eGovPH. Digital IDs there can be shown offline after the first load.</p>
+<a class="row" href="https://psa.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/philsys.png" alt="PhilSys" width="40" height="40"></span><div class="tx"><b>PhilSys ePhilID</b><span>National ID</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#national"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>eDriver's License</b><span>LTO</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#national"><span class="tile lg"><img src="assets/ag-philhealth.png" alt="PhilHealth" width="40" height="40"></span><div class="tx"><b>PhilHealth</b><span>Member ID</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="row" href="#national"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>TIN ID</b><span>BIR</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+<h4 class="h4">Issued documents</h4>
+          <a class="row" href="#request-detail"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Mayor's Permit 2026</b><span>Valid until Dec 31, 2026</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#request-detail"><span class="tile "><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Barangay Clearance</b><span>Issued Oct 12, 2026</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <div class="ph"><span class="ph-tag">Placeholder</span><b>Official ID design</b>Replace the card with the municipality's approved ID layout and signatory. The seal is already in place.</div>
+          <button type="button" class="btn ghost" data-toast="Adding to a phone wallet is not part of this design preview.">Add to phone wallet</button>
+
+        
+<a class="helpchip" href="#help" data-open="chat"><svg class="i s18" aria-hidden="true"><use href="#i-help"/></svg>Need help with this?</a>
+        </div>
+      </section>
+
+      <section class="screen" id="s-family" data-title="Family members" data-group="Account" hidden>
+<div class="hd"><div class="t"><a class="back" href="#profile" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Family members</h2></div><p>Request or pay on behalf of someone</p></div>        <div class="scroll" style="gap:12px">
+
+          <div class="row"><span class="ava" style="width:44px;height:44px;font-size:14px">MD</span><div class="tx"><b>Maria dela Cruz</b><span>Spouse  ·  Verified</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></div>
+          <div class="row"><span class="ava" style="width:44px;height:44px;font-size:14px">LD</span><div class="tx"><b>Lola Pacita dela Cruz</b><span>Parent  ·  Senior citizen</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></div>
+          <div class="row"><span class="ava" style="width:44px;height:44px;font-size:14px">AD</span><div class="tx"><b>Ana dela Cruz</b><span>Child  ·  Minor</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></div>
+          <a class="btn ghost" href="#family" data-toast="Add member form is not part of this design preview."><svg class="i s20" aria-hidden="true"><use href="#i-users"/></svg>Add a family member</a>
+          <p class="sm mu" style="margin:0">Useful for senior citizens and minors. Each member keeps their own records. Rules on proof of relationship should come from the municipality.</p>
+
+        </div>
+      </section>
+
+      <section class="screen" id="s-maintenance" data-title="Maintenance" data-group="States" hidden>
+        <div class="scroll" style="justify-content:center;align-items:center;text-align:center;gap:14px"><div class="art-il "><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: a gear"><ellipse class="a" cx="100" cy="86" rx="72" ry="64"/><circle class="s" cx="100" cy="72" r="38" stroke-width="12" stroke-dasharray="9.95 9.95"/><circle class="w" cx="100" cy="72" r="30"/><circle class="c" cx="100" cy="72" r="11"/><path class="c" transform="translate(150 26) scale(0.9)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="b" transform="translate(36 100) scale(0.6)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div><h3 class="h3" style="font-size:22px">Back soon</h3><p class="mu" style="margin:0;line-height:1.55;max-width:280px">We are updating the app. Online services return on [date and time]. Emergency hotlines still work.</p><a class="btn" href="#emergency">Emergency hotlines</a><a class="btn ghost" href="#home">Try again</a></div>
+      </section>
+
+      <section class="screen" id="s-not-found" data-title="Page not found" data-group="States" hidden>
+        <div class="scroll" style="justify-content:center;align-items:center;text-align:center;gap:14px"><div class="art-il "><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: a magnifying glass"><ellipse class="a" cx="100" cy="86" rx="72" ry="64"/><circle class="w" cx="92" cy="70" r="36"/><path class="sc" d="m118 98 30 30"/><text x="92" y="82" text-anchor="middle" class="tx2" style="font-size:34px">?</text><path class="c" transform="translate(148 28) scale(0.9)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="b" transform="translate(34 44) scale(0.6)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div><h3 class="h3" style="font-size:22px">We could not find that page</h3><p class="mu" style="margin:0;line-height:1.55;max-width:280px">The link may be old or mistyped. Try searching, or go back to the home screen.</p><a class="btn" href="#search">Search</a><a class="btn ghost" href="#home">Home</a></div>
+      </section>
+
+      <section class="screen" id="s-guides" data-title="Guides for life events" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Guides</h2></div><p>Step by step, by situation, not by office</p></div>        <div class="scroll" style="gap:10px">
+<details class="acc guide"><summary><span class="tile a s40"><svg class="i s20" aria-hidden="true"><use href="#i-store"/></svg></span><span style="flex:1"><b>I want to start a business</b><br><small class="mu">5 steps, about 2 weeks (sample)</small></span><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="gsteps"><a class="gstep" href="#visit" data-open="book"><em>1</em><div><b>Check the zoning of your location</b><span>Zoning office</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#barangays"><em>2</em><div><b>Get the barangay business clearance</b><span>At your barangay</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#health"><em>3</em><div><b>Get health and fire clearances</b><span>Health office and BFP</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#business"><em>4</em><div><b>Apply for the Mayor's Permit</b><span>BPLO</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#pay"><em>5</em><div><b>Pay the fees</b><span>Treasurer</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a></div></details><details class="acc guide"><summary><span class="tile g s40"><svg class="i s20" aria-hidden="true"><use href="#i-heart"/></svg></span><span style="flex:1"><b>We are having a baby</b><br><small class="mu">Register the birth and claim benefits</small></span><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="gsteps"><a class="gstep" href="#service-detail"><em>1</em><div><b>Register the birth</b><span>Civil Registrar</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#request"><em>2</em><div><b>Request the birth certificate</b><span>PSA copy</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#eligibility"><em>3</em><div><b>Check family assistance programs</b><span>MSWD</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a></div></details><details class="acc guide"><summary><span class="tile a s40"><svg class="i s20" aria-hidden="true"><use href="#i-users"/></svg></span><span style="flex:1"><b>I am turning 60</b><br><small class="mu">Senior citizen benefits</small></span><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="gsteps"><a class="gstep" href="#eligibility"><em>1</em><div><b>Check what you are eligible for</b><span>Quick checker</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#assistance"><em>2</em><div><b>Apply for a Senior Citizen ID</b><span>MSWD</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#visit" data-open="book"><em>3</em><div><b>Book a health check-up</b><span>Health office</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a></div></details><details class="acc guide"><summary><span class="tile  s40"><svg class="i s20" aria-hidden="true"><use href="#i-bldg"/></svg></span><span style="flex:1"><b>I want to build or renovate</b><br><small class="mu">Permits and clearances</small></span><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="gsteps"><a class="gstep" href="#tax"><em>1</em><div><b>Check the tax declaration</b><span>Assessor</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#request"><em>2</em><div><b>Get the barangay clearance</b><span>Barangay</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a><a class="gstep" href="#service-detail"><em>3</em><div><b>Apply for the building permit</b><span>[Office]</span></div><svg class="i s18" aria-hidden="true"><use href="#i-chev"/></svg></a></div></details><div class="ph"><span class="ph-tag">Placeholder</span><b>More guides</b>Add guides for the 8 most common life events in Santa Cruz: starting school, moving in, losing a document, a death in the family, registering a pet, farmers and fisherfolk, getting a job, applying for a scholarship.</div>
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-eligibility" data-title="Am I eligible?" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#social" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Am I eligible?</h2></div><p>Answer 4 quick questions</p></div>        <div class="scroll" style="gap:12px">
+
+          <label class="field"><span>Your age</span><input class="inp" id="el-age" type="number" inputmode="numeric" min="0" max="120" placeholder="e.g. 62"></label>
+          <label class="opt"><input class="sr" type="checkbox" id="el-pwd"><span class="tx"><b>I have a disability (PWD)</b></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="checkbox" id="el-solo"><span class="tx"><b>I am a solo parent</b></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <label class="opt"><input class="sr" type="checkbox" id="el-low"><span class="tx"><b>My household has a low or irregular income</b></span><span class="rad"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span></label>
+          <button type="button" class="btn" id="el-go">See programs for me</button>
+          <div id="el-res" style="display:flex;flex-direction:column;gap:10px"></div>
+          <p class="sm mu" style="margin:0">This is a guide, not a decision. MSWD confirms eligibility using official rules. Program list is a sample.</p>
+
+        </div>
+
+      </section>
+
+      <section class="screen" id="s-national" data-title="National services" data-group="Government services" hidden>
+<div class="hd"><div class="t"><a class="back" href="#services" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>National services</h2></div><p>Official sites of agencies in eGovPH</p></div><div class="scroll" style="gap:8px">
+<div class="callout"><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg><p>These open official agency websites in your browser. You will leave this app.</p></div><h4 class="h4">The national app</h4><a class="row" href="https://e.gov.ph" target="_blank" rel="noopener"><span class="tile s44"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>eGovPH</b><span>The national super app and website · e.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><h4 class="h4" style="margin-top:6px">IDs and civil records</h4><a class="row" href="https://psa.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/psa.png" alt="Philippine Statistics Authority" width="40" height="40"></span><div class="tx"><b>PSA and PhilSys (National ID)</b><span>Birth, marriage and death certificates; ePhilID information · psa.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.nbi.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>NBI</b><span>Clearance · nbi.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.pnp.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-pnp.png" alt="Philippine National Police" width="40" height="40"></span><div class="tx"><b>PNP<span class="chk">Check</span></b><span>Police clearance and reports · pnp.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://lto.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-lto.png" alt="Land Transportation Office" width="40" height="40"></span><div class="tx"><b>LTO<span class="chk">Check</span></b><span>Driver's license and registration · lto.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.prc.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>PRC</b><span>Professional licenses · prc.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><h4 class="h4" style="margin-top:6px">Social services</h4><a class="row" href="https://www.sss.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-sss.png" alt="Social Security System" width="40" height="40"></span><div class="tx"><b>SSS</b><span>Member services · sss.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://gsismo.e.gov.ph/" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-gsis.png" alt="GSIS" width="40" height="40"></span><div class="tx"><b>GSIS</b><span>Member services (GSIS Member Online via eGov) · gsismo.e.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.philhealth.gov.ph/services" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-philhealth.png" alt="PhilHealth" width="40" height="40"></span><div class="tx"><b>PhilHealth</b><span>Online services and member portal · philhealth.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.pagibigfund.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-pagibig.png" alt="Pag-IBIG Fund" width="40" height="40"></span><div class="tx"><b>Pag-IBIG Fund</b><span>Virtual Pag-IBIG · pagibigfund.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><h4 class="h4" style="margin-top:6px">Work and livelihood</h4><a class="row" href="https://philjobnet.gov.ph/" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>PhilJobNet (DOLE)</b><span>Job search and employment services · philjobnet.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.dole.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-dole.png" alt="DOLE" width="40" height="40"></span><div class="tx"><b>DOLE<span class="chk">Check</span></b><span>SPES, internships, livelihood programs · dole.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.tesda.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>TESDA</b><span>Skills training and scholarships · tesda.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://dmw.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>DMW</b><span>Overseas Filipino workers · dmw.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://owwa.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-owwa.png" alt="OWWA" width="40" height="40"></span><div class="tx"><b>OWWA<span class="chk">Check</span></b><span>OFW welfare · owwa.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><h4 class="h4" style="margin-top:6px">Tax, travel and health</h4><a class="row" href="https://www.bir.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-bir.png" alt="Bureau of Internal Revenue" width="40" height="40"></span><div class="tx"><b>BIR<span class="chk">Check</span></b><span>TIN and tax services · bir.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://etravel.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>eTravel</b><span>Arrival and departure QR · etravel.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://dfa.gov.ph" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>DFA</b><span>Passport and consular services · dfa.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://doh.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-doh.png" alt="Department of Health" width="40" height="40"></span><div class="tx"><b>DOH</b><span>Health programs · doh.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><h4 class="h4" style="margin-top:6px">Complaints and legal help</h4><a class="row" href="https://ecms.arta.gov.ph/" target="_blank" rel="noopener"><span class="tile s40"><svg class="i s20" aria-hidden="true"><use href="#i-globe"/></svg></span><div class="tx"><b>ARTA</b><span>File a red tape complaint (ARTA Front Desk) · ecms.arta.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.pao.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-pao.png" alt="Public Attorney's Office" width="40" height="40"></span><div class="tx"><b>PAO<span class="chk">Check</span></b><span>Free legal assistance · pao.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row" href="https://www.dswd.gov.ph" target="_blank" rel="noopener"><span class="tile lg"><img src="assets/ag-dswd.png" alt="DSWD" width="40" height="40"></span><div class="tx"><b>DSWD<span class="chk">Check</span></b><span>Social protection programs · dswd.gov.ph</span></div><svg class="i s18" aria-hidden="true"><use href="#i-ext"/></svg></a><div class="ph"><span class="ph-tag">Placeholder</span><b>Links checked Nov 26, 2026</b>Rows tagged Check were not confirmed in this session. A staff member should open every link before launch and replace any that moved. See LINKS.md.</div>
+</div>
+      </section>
+
+      <section class="screen" id="s-start" data-title="What do you need today?" data-group="Get started" hidden>
+        <div class="scroll" style="gap:14px">
+          <div class="start-h"><img src="assets/seal.png" alt="" width="44" height="44"><div><small>You are all set, Juan</small><h2>What do you need today?</h2></div></div>
+          <p class="mu" style="margin:0">Pick one to begin. You can find everything else in Services.</p>
+          <a class="start-t" href="#request"><span class="tile"><svg class="i s28" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Get a document</b><span>Barangay clearance, certificates, permits</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="start-t" href="#pay"><span class="tile a"><svg class="i s28" aria-hidden="true"><use href="#i-card"/></svg></span><div class="tx"><b>Pay a fee or tax</b><span>Real property tax, permits, local fees</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="start-t" href="#report"><span class="tile r"><svg class="i s28" aria-hidden="true"><use href="#i-alert"/></svg></span><div class="tx"><b>Report a problem</b><span>Streetlight, garbage, drainage, with a photo</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <div class="spacer"></div>
+          <a class="btn ghost" href="#home">Just let me look around</a>
+        </div>
+      </section>
+
+      <section class="screen photo-screen" id="s-lock" data-title="PIN lock" data-group="States" hidden>
+        <div class="photo-bg" aria-hidden="true"></div>
+<div class="scroll" style="gap:18px;align-items:center;padding-top:48px">
+<div class="ava" style="width:64px;height:64px;font-size:22px">JD</div><h3 class="h3" style="font-size:22px;margin:0">Welcome back, Juan</h3>
+<p class="mu" style="margin:0;text-align:center">Enter your PIN to open the app. (Design preview: any PIN works, 000000 shows the error.)</p>
+<div class="pinpad" data-next="home" data-msg="" data-pin="000000"><div class="pin" aria-live="polite"><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="err pin-err" role="alert" hidden></p><div class="keys"><button type="button" class="key" data-k="1">1</button><button type="button" class="key" data-k="2">2</button><button type="button" class="key" data-k="3">3</button><button type="button" class="key" data-k="4">4</button><button type="button" class="key" data-k="5">5</button><button type="button" class="key" data-k="6">6</button><button type="button" class="key" data-k="7">7</button><button type="button" class="key" data-k="8">8</button><button type="button" class="key" data-k="9">9</button><span></span><button type="button" class="key" data-k="0">0</button><button type="button" class="key" data-k="x" aria-label="Delete"><svg class="i s20" aria-hidden="true"><use href="#i-back"/></svg></button></div></div>
+<a href="#signin" style="color:var(--pl);font-weight:700">Forgot PIN?</a></div>
+      </section>
+
+      <section class="screen" id="s-gate" data-title="Sign in required" data-group="States" hidden>
+<div class="hd"><div class="t"><a class="back" href="#home" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Sign in to continue</h2></div><p>You are browsing as a guest</p></div><div class="scroll" style="gap:16px;align-items:center;text-align:center">
+<span class="tile" style="width:80px;height:80px;border-radius:24px;margin-top:16px"><svg class="i s32" aria-hidden="true"><use href="#i-lock"/></svg></span>
+<h3 class="h3" style="font-size:22px;margin:0">This needs a verified account</h3>
+<p class="mu" style="margin:0;line-height:1.55">Requests, payments, queue numbers and your resident ID are only for verified residents. This keeps your records private.</p>
+<div class="card" style="text-align:left;width:100%"><div class="lvl"><div><em>1</em><span><b>Guest</b> Read news, hotlines and hazards, use search, help and public documents</span></div><div><em>2</em><span><b>Verified resident</b> Request documents, pay, queue, resident ID, family members</span></div></div></div>
+<div class="spacer"></div>
+<a class="btn" href="#signin" style="width:100%">Sign in or create account</a>
+<a class="btn ghost" href="#home" style="width:100%">Keep browsing</a></div>
+      </section>
+
+      <section class="screen" id="s-pay-failed" data-title="Payment failed" data-group="States" hidden>
+<div class="hd"><div class="t"><a class="back" href="#pay" aria-label="Back"><svg class="i " aria-hidden="true"><use href="#i-back"/></svg></a><h2>Payment not completed</h2></div><p>Nothing was charged</p></div><div class="scroll" style="gap:14px;align-items:center;text-align:center">
+<div class="art-il "><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: a card with a cross"><ellipse class="a" cx="100" cy="86" rx="72" ry="64"/><rect class="w" x="48" y="42" width="104" height="70" rx="10"/><rect class="b" x="48" y="58" width="104" height="14"/><path class="cl" d="M62 94h28"/><circle class="n" cx="146" cy="108" r="20"/><path class="sw" d="m138 100 16 16M154 100l-16 16"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div>
+<h3 class="h3" style="font-size:22px;margin:0">Payment did not go through</h3>
+<p class="mu" style="margin:0;line-height:1.55">Your bank or e-wallet declined the payment or the connection dropped. Your request is saved and still unpaid.</p>
+<div class="card kv" style="width:100%;text-align:left"><div><span>Request</span><b>Barangay Clearance</b></div><div><span>Amount</span><b>&#8369; 80.00</b></div><div><span>Status</span><b>Unpaid</b></div></div>
+<div class="spacer"></div>
+<a class="btn" href="#pay" style="width:100%">Try again</a>
+<a class="btn ghost" href="#pay" style="width:100%">Choose another method</a>
+<a class="btn ghost" href="#visit" data-open="queue" style="width:100%">Pay at the counter</a>
+<a href="#help" style="color:var(--pl);font-weight:700;font-size:13px">Money was deducted? Contact help</a></div>
+      </section>
+
+      <!-- 37 EMPTY STATE -->
+      <section class="screen" id="s-requests-empty" data-title="Empty state" data-group="States" hidden>
+        <div class="hd"><h2>My requests</h2><p>Track every document, permit and report</p></div>
+        <div class="scroll">
+          <div class="seg"><a href="#requests">Active</a><a class="on" href="#requests-empty" aria-current="page">Completed</a></div>
+          <div class="empty" style="display:flex;flex-direction:column">
+            <div class="art-il "><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: an empty tray"><ellipse class="a" cx="100" cy="86" rx="72" ry="64"/><path class="w" d="M44 96l14-46h84l14 46v34H44z"/><path class="s" d="M44 96h34l6 12h32l6-12h34"/><path class="s" d="M76 66h48M82 80h36" opacity=".5"/><path class="c" transform="translate(146 30) scale(1)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="b" transform="translate(40 40) scale(0.6)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div>
+            <h2>No completed requests yet</h2>
+            <p>Finished documents, permits and reports will show up here, with their receipts.</p>
+            <a class="btn" href="#services" style="align-self:stretch">Browse services</a>
+          </div>
+        </div>
+        <div class="nav" data-nav="requests"></div>
+      </section>
+
+      <!-- 38 OFFLINE -->
+      <section class="screen" id="s-offline" data-title="Offline state" data-group="States" hidden>
+        <div class="scroll empty" style="display:flex">
+          <div class="art-il "><svg class="il" viewBox="0 0 200 160" role="img" aria-label="Illustration: a cloud with a line through it"><ellipse class="a" cx="100" cy="86" rx="72" ry="64"/><path class="w" d="M58 112a24 24 0 0 1 4-47 36 36 0 0 1 70 8 20 20 0 0 1 4 39z"/><path class="sc" d="M54 38 148 130"/><path class="c" transform="translate(150 28) scale(0.9)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="b" transform="translate(36 52) scale(0.6)" d="M12 0C12 7 17 12 24 12C17 12 12 17 12 24C12 17 7 12 0 12C7 12 12 7 12 0Z"/><path class="s" opacity=".35" d="M22 148q9-7 18 0t18 0t18 0t18 0t18 0t18 0t18 0"/></svg></div>
+          <h2>You are offline</h2>
+          <p>Your drafts are saved and will send when the connection returns. Emergency numbers still work.</p>
+          <div class="card" style="align-self:stretch;text-align:left"><div class="kv"><div><span>National</span><b>911</b></div><div><span>MDRRMO</span><b>(049) 523-3780</b></div><div><span>PNP</span><b>(049) 523-1815</b></div><div><span>BFP</span><b>(049) 523-3752</b></div></div></div>
+          <h4 class="h4" style="align-self:flex-start;margin:4px 0 0">Saved on this phone</h4>
+          <a class="row" href="#wallet" style="align-self:stretch;text-align:left"><span class="tile lg"><img src="assets/seal.png" alt="" width="40" height="40"></span><div class="tx"><b>My Santa Cruz ID</b><span>Works offline after the first load</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <a class="row" href="#request-detail" style="align-self:stretch;text-align:left"><span class="tile"><svg class="i s22" aria-hidden="true"><use href="#i-doc"/></svg></span><div class="tx"><b>Barangay Clearance</b><span>Step 2 of 4 · last updated Nov 26, 4:10 PM</span></div><svg class="i s20" aria-hidden="true"><use href="#i-chev"/></svg></a>
+          <p class="sm mu" style="margin:0;align-self:flex-start">Status shown may be out of date until you are back online.</p>
+          <a class="btn" href="#home" style="align-self:stretch">Try again</a>
+        </div>
+      </section>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </main>
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/enhance.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/home.js"></script>
+<script src="js/more.js"></script>
+
+</body>
+</html>
